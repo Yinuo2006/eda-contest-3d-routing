@@ -1,0 +1,7 @@
+case	config_mk	def_size	hbt_count	status
+ariane133	designs/nangate45_3D/ariane133/config.mk	48M	4025	done (matches official)
+ariane136	designs/nangate45_3D/ariane136/config.mk	50M	4046	done (matches official)
+bp	designs/nangate45_3D/black_parrot/config.mk	145M	3847	done (matches official; 15.0 GB DRT peak)
+bp_multi	designs/nangate45_3D/bp_multi_top/config.mk	43M	3072	done (matches official)
+bp_quad	designs/nangate45_3D/bp_quad/config.mk	521M	27835	done (matches official; needs 27.4GiB RAM + 24GiB swap)
+swerv_wrapper	designs/nangate45_3D/swerv_wrapper/config.mk	22M	1278	done (matches official)

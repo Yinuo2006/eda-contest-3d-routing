@@ -1,0 +1,12 @@
+case	stage	wall_s	peak_memory_mb	rc	notes
+swerv_wrapper	evaluate	3079	8916.8	0	matches official baseline; DRT upper-pass peak 7475.7 MB; run-grt not separately recorded
+bp_multi	run-grt	381	3390.6	0
+bp_multi	evaluate	2913	10282.1	0
+ariane133	run-grt	351	4548.9	0
+ariane133	evaluate	4654	12210.7	0
+ariane136	run-grt	350	4689.8	0
+ariane136	evaluate	4992	12272.6	0
+bp	run-grt	395	6742.3	0
+bp	evaluate	5823	15040.5	0	DRT peak 15.0 GB, just under the 15.51 GiB Docker limit
+bp_quad	run-grt	1206	24706.8	0	retry with Docker 27.4GiB RAM (variant tm_baseline_v1_32g); first attempt OOM'd at 15.51GiB
+bp_quad	evaluate	29338	27329.6	0	retry with 24GiB WSL2 swap; peak 26.7 GiB; matches official baseline

@@ -1,0 +1,124 @@
+=== [2026-10-09 04:19:06] ariane136 run-grt START ===
+Refreshing public OpenROAD source from pinned Git checkout...
+Refreshing OpenROAD-3D flow from EDA_contest...
+Materialized baseline=a266dbc4a5ea022c415e0039a2c10abcf3eefd05
+Materialized OpenROAD=305d3ba2ddfd00591924cc586ad408179f566afe
+[INFO][FLOW] Using platform directory /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D
+/workspace/Open3DBench/.contest/OpenROAD-3D/flow/util/generate-vars.sh vars
+OpenROAD 305d3ba2ddfd00591924cc586ad408179f566afe+public.1f73949a82d6 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef/NangateOpenCellLibrary.tech.lef, created 42 layers, 55 vias
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_bottom/NangateOpenCellLibrary.macro.mod.bottom.lef, created 138 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_upper/fakeram45_256x16.upper.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_upper/NangateOpenCellLibrary.macro.mod.upper.lef, created 135 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_bottom/fakeram45_256x16.bottom.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/ariane136/tm_baseline_v1/4_1_cts.def
+[INFO ODB-0128] Design: ariane
+[INFO ODB-0094] 		Created 100000 Insts
+[INFO ODB-0097] 		Created 100000 Nets
+[INFO ODB-0130]     Created 495 pins.
+[INFO ODB-0131]     Created 161761 components and 940625 component-terminals.
+[INFO ODB-0133]     Created 192438 nets and 625033 connections.
+[INFO ODB-0134] Finished DEF file: /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/ariane136/tm_baseline_v1/4_1_cts.def
+[INFO][FLOW] Using platform directory /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D
+mkdir -p /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/ariane136/tm_baseline_v1 /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/ariane136/tm_baseline_v1 /workspace/Open3DBench/.contest/flow-work/reports/nangate45_3D/ariane136/tm_baseline_v1
+( /workspace/Open3DBench/.contest/openroad-build/bin/openroad -exit -no_init  /workspace/Open3DBench/.contest/OpenROAD-3D/flow/scripts/global_route.tcl -metrics /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/ariane136/tm_baseline_v1/5_1_grt.json) 2>&1 | tee /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/ariane136/tm_baseline_v1/5_1_grt.tmp.log
+OpenROAD 305d3ba2ddfd00591924cc586ad408179f566afe+public.1f73949a82d6 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+Die-by-die GRT: bottom=170458 upper=4046
+  bottom layers: metal2-metal10
+  upper layers:  metal11-metal20
+Die GRT layer window: metal2-metal10
+Pass1: queued 170458 bottom nets for GRT
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.7995  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.7995  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.5975  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.5975  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 136
+[INFO GRT-0004] Blockages: 2842
+[INFO GRT-0019] Found 918 clock nets.
+[WARNING GRT-0281] Net net211 has a large fanout of 21406 terminals.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 21406
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal          0             0          0.00%
+metal2     Vertical      1664271        776962          53.32%
+metal3     Horizontal    2241783       1102807          50.81%
+metal4     Vertical      1129366        554508          50.90%
+metal5     Horizontal    1246279        612146          50.88%
+metal6     Vertical      1246279        612146          50.88%
+metal7     Horizontal     435901        191252          56.12%
+metal8     Vertical       435901        191252          56.12%
+metal9     Horizontal     217776        122150          43.91%
+metal10    Vertical       212323        120959          43.03%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/2
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_0_clk_i_regs
+[INFO GRT-0102] Start extra iteration 1/2
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_1_0_0_clk_i_regs
+[INFO GRT-0102] Start extra iteration 1/2
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_2_0_0_clk_i_regs
+[INFO GRT-0102] Start extra iteration 1/2
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_0_clk_i
+[INFO GRT-0102] Start extra iteration 1/2
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clk_i
+[INFO GRT-0102] Start extra iteration 1/2
+[INFO GRT-0102] Start extra iteration 2/2
+[INFO GRT-0197] Via related to pin nodes: 626874
+[INFO GRT-0198] Via related Steiner nodes: 43088
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 959881
+[INFO GRT-0112] Final usage 3D: 4600509
+[INFO GRT-0718] Validated pin coverage for 170458 die-local nets.
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1               0             0            0.00%             0 /  0 /  0
+metal2          776962        378907           48.77%             0 /  3 / 341
+metal3         1102807        523391           47.46%             4 /  1 / 1332
+metal4          554508        227070           40.95%             1 /  3 / 351
+metal5          612146        224399           36.66%             4 /  1 / 762
+metal6          612146        225946           36.91%             1 /  4 / 297
+metal7          191252         49076           25.66%             3 /  0 / 281
+metal8          191252         47186           24.67%             0 /  1 / 101
+metal9          122150         23041           18.86%             2 /  0 / 197
+metal10         120959         21850           18.06%             0 /  2 / 92
+---------------------------------------------------------------------------------------
+Total          4284182       1720866           40.17%            15 / 15 / 3754
+
+[INFO GRT-0018] Total wirelength: 6594854 um
+[INFO GRT-0014] Routed nets: 170458
+[WARNING GRT-0704] Try reduce the layer adjustment from 50% to 25%
+[WARNING GRT-0115] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0303] Global routing runtime = 00:00:54
+Die-isolated subprocess pass upper (metal11-metal20) -> /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/ariane136/tm_baseline_v1/route_upper.guide
+Merging 2 guide files -> /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/ariane136/tm_baseline_v1/route.guide
+Using algorithm-native pin access; guide-file repair is not part of this flow
+Checking raw merged guide layers without mutation
+Validating merged HBT/die guides in /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/ariane136/tm_baseline_v1
+Loading merged guides into ODB via subprocess
+mv /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/ariane136/tm_baseline_v1/5_1_grt.tmp.log /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/ariane136/tm_baseline_v1/5_1_grt.log
+GRT submission ready: /workspace/Open3DBench/output/ariane136/tm_baseline_v1
+MEASURE|rc=0|wall_s=350|peak_bytes=4917575680
+=== [2026-10-09 04:24:57] ariane136 run-grt END rc=0 ===

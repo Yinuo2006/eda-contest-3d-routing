@@ -1,0 +1,80 @@
+=== [2026-10-09 12:41:53] bp_quad evaluate START ===
+bin/evaluate: OK
+bin/openroad_eval: OK
+bin/openroad_eval.real: OK
+OpenROAD taiwei-orfs-gui 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+Submission snapshot:
+  ODB:   /workspace/Open3DBench/output/bp_quad/tm_baseline_v1_32g/5_1_grt.odb
+  DEF:   /workspace/Open3DBench/.contest/evaluator-submissions/bp_quad_20261008_214154_9/submission.def
+  guide: /workspace/Open3DBench/.contest/evaluator-submissions/bp_quad_20261008_214154_9/route.guide
+  staged ODB: /workspace/Open3DBench/.contest/evaluator-submissions/bp_quad_20261008_214154_9/5_1_grt.odb
+  removed wires: 0
+  removed special wires: 0
+{
+  "die_net_counts": {
+    "bottom": 1133072,
+    "special": 202097,
+    "upper": 27835
+  },
+  "errors": [],
+  "guide_source": "submission_odb",
+  "legal": true,
+  "logical_net_map": {},
+  "metrics": {
+    "hbt_capacity": 152100,
+    "hbt_count": 27835,
+    "hbt_excess_count": 0,
+    "hbt_free_limit": 45630,
+    "hbt_grid_origin_x_dbu": 11990,
+    "hbt_grid_origin_y_dbu": 11940,
+    "hbt_pitch_dbu": 12800,
+    "hbt_pitch_um": 6.4
+  },
+  "schema_version": 1,
+  "warnings": []
+}
+Refreshing evaluator flow from the image-pinned copy...
+[INFO][FLOW] Using platform directory /workspace/Open3DBench/.contest/evaluator-submissions/bp_quad_20261008_214154_9/OpenROAD-3D/flow/platforms/nangate45_3D
+/workspace/Open3DBench/.contest/evaluator-submissions/bp_quad_20261008_214154_9/OpenROAD-3D/flow/util/generate-vars.sh vars
+[INFO][FLOW] Using platform directory /workspace/Open3DBench/.contest/evaluator-submissions/bp_quad_20261008_214154_9/OpenROAD-3D/flow/platforms/nangate45_3D
+mkdir -p /workspace/Open3DBench/.contest/evaluator-work/bp_quad_20261008_214614_22/results/nangate45_3D/bp_quad/contest_eval_bp_quad_20261008_214614_22 /workspace/Open3DBench/.contest/evaluator-work/bp_quad_20261008_214614_22/logs/nangate45_3D/bp_quad/contest_eval_bp_quad_20261008_214614_22 /workspace/Open3DBench/.contest/evaluator-work/bp_quad_20261008_214614_22/reports/nangate45_3D/bp_quad/contest_eval_bp_quad_20261008_214614_22
+( /opt/contest/evaluator/bin/openroad_eval -exit -no_init  /workspace/Open3DBench/.contest/evaluator-submissions/bp_quad_20261008_214154_9/OpenROAD-3D/flow/scripts/detail_route.tcl -metrics /workspace/Open3DBench/.contest/evaluator-work/bp_quad_20261008_214614_22/logs/nangate45_3D/bp_quad/contest_eval_bp_quad_20261008_214614_22/5_2_route.json) 2>&1 | tee /workspace/Open3DBench/.contest/evaluator-work/bp_quad_20261008_214614_22/logs/nangate45_3D/bp_quad/contest_eval_bp_quad_20261008_214614_22/5_2_route.tmp.log
+OpenROAD taiwei-orfs-gui 
+Features included (+) or not (-): +GPU -GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 16 thread(s).
+Die-by-die DRT orchestrator threads: 32
+Deferring HBT buffer-to-via conversion until after die-by-die DRT
+DRT layer windows: bottom=metal1-metal10 upper=metal11-metal20
+Die-by-die DRT pass bottom (metal1-metal10) -> /workspace/Open3DBench/.contest/evaluator-work/bp_quad_20261008_214614_22/results/nangate45_3D/bp_quad/contest_eval_bp_quad_20261008_214614_22/5_2_route_bottom.odb
+DRT pass bottom failed: child killed: kill signal
+[INFO DRT-0036] via17 guide region query size = 0.
+[INFO DRT-0036] metal18 guide region query size = 0.
+[INFO DRT-0036] via18 guide region query size = 0.
+[INFO DRT-0036] metal19 guide region query size = 0.
+[INFO DRT-0036] via19 guide region query size = 0.
+[INFO DRT-0036] metal20 guide region query size = 0.
+[INFO DRT-0179] Init gr pin query.
+[INFO DRT-0267] cpu time = 00:01:54, elapsed time = 00:00:22, memory = 13485.20 (MB), peak = 13632.33 (MB)
+[INFO DRT-0245] skipped writing guide updates to database.
+[INFO DRT-0181] Start track assignment.
+[INFO DRT-0184] Done with 3764599 vertical wires in 18 frboxes and 5532302 horizontal wires in 18 frboxes.
+[INFO DRT-0186] Done with 1442153 vertical wires in 18 frboxes and 1335265 horizontal wires in 18 frboxes.
+[INFO DRT-0182] Complete track assignment.
+[INFO DRT-0267] cpu time = 00:28:51, elapsed time = 00:06:09, memory = 24065.55 (MB), peak = 24381.11 (MB)
+[INFO DRT-0187] Start routing data preparation.
+[INFO DRT-0267] cpu time = 00:00:13, elapsed time = 00:00:13, memory = 25388.84 (MB), peak = 25387.62 (MB)
+[INFO DRT-0194] Start detail routing.
+[INFO DRT-0195] Start 0th optimization iteration.
+    Completing 10% with 21562 violations.
+    elapsed time = 00:09:12, memory = 26476.78 (MB).
+
+[ERROR UKN-0625] DRT pass bottom failed; see /workspace/Open3DBench/.contest/evaluator-work/bp_quad_20261008_214614_22/logs/nangate45_3D/bp_quad/contest_eval_bp_quad_20261008_214614_22/drt_pass_bottom.log
+Error: detail_route.tcl, 123 UKN-0625
+make: *** [Makefile:1013: do-5_2_route] Error 1
+MEASURE|rc=2|wall_s=3604|peak_bytes=28719456256
+=== [2026-10-09 13:41:58] bp_quad evaluate END rc=2 ===

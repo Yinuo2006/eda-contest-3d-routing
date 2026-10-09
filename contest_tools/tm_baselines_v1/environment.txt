@@ -1,0 +1,45 @@
+# EDA Elite Challenge 2026 Topic 5 — Baseline Environment (tm_baseline_v1)
+
+## Host
+- OS: Windows 11 Pro (build 10.0.26100)
+- Docker: 29.8.2 (Docker Desktop + WSL2)
+- Resources: 16 vCPU, 16.65 GB RAM total (Docker Desktop memory ~15.5 GiB usable by the VM)
+- Working repo: D:/Open3DBench (EDA_contest branch, HEAD a266dbc4a5ea022c415e0039a2c10abcf3eefd05)
+- Shell: Git Bash (MSYS)
+
+## Contest image
+- Image tag: gaocr/3dbench-contest:20260914
+- Image ID: sha256:ac5b1f7476f5d05485a67a0d39e031e9e34410158d875912a0568b2b51126623
+- Evaluator revision: 20260914 (metrics match official BASELINE_RESULTS.json exactly on swerv_wrapper)
+- Container run as root (no --user), to avoid shutil.copystat utime EPERM on the Windows bind mount.
+
+## Build / versions
+- Public OpenROAD (GRT/HBT) binary: D:/Open3DBench/.contest/openroad-build/bin/openroad
+- OpenROAD base commit: 305d3ba2ddfd00591924cc586ad408179f566afe
+- Baseline commit (source-version == build-version): a266dbc4a5ea022c415e0039a2c10abcf3eefd05
+- Input package: input/open3dbench_8cases_post_hbt_input_20260724
+
+## Container invocation (see run_baselines.sh)
+MSYS_NO_PATHCONV=1 docker run --rm --init --entrypoint /bin/bash --ulimit stack=-1:-1 \
+  -e HOME=/workspace/Open3DBench/.contest/home \
+  -e CONTEST_ROOT=/workspace/Open3DBench \
+  -v "D:/Open3DBench:/workspace/Open3DBench" \
+  -v "D:/Open3DBench/OpenROAD-GRT:/workspace/Open3DBench/OpenROAD-GRT-HBT:ro" \
+  -w /workspace/Open3DBench \
+  gaocr/3dbench-contest:20260914 <command...>
+
+## Contest CLI
+/opt/contest/bin/contest <command>  (subcommands: status materialize build run-grt evaluate shell)
+- run-grt <case> <input-root> [variant]        -> output/<case>/<variant>/5_1_grt.odb
+- evaluate <case> <input-root> <submission-dir> [report-dir] -> reports/<...>/metrics.json
+
+## Known Windows gotchas (all resolved)
+1. MSYS path conversion: set MSYS_NO_PATHCONV=1, else docker -v/-w container paths get mangled.
+2. Git "dubious ownership": .contest/home/.gitconfig -> safe.directory /workspace/Open3DBench.
+3. Run as root (drop --user) to avoid utime EPERM in source materialize (shutil.copystat).
+4. CRLF: the GRT tcl source chain is LF end-to-end (host file -> materialized src -> embedded base64 in grt-tclInitVar.cc); no CRLF "wrong # args" issue remains after a clean rebuild.
+
+## Resource measurement method
+- Wall time: date +%s around the contest command inside the container.
+- Peak memory: /sys/fs/cgroup/memory.peak (cgroup v2) read at end of the container's command, before --rm removes it.
+  This is the container-level peak (RSS + page cache); DRT is the dominant consumer.

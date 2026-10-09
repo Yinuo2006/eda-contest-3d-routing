@@ -1,0 +1,138 @@
+=== [2026-10-09 02:00:42] bp_multi run-grt START ===
+Refreshing public OpenROAD source from pinned Git checkout...
+Refreshing OpenROAD-3D flow from EDA_contest...
+Materialized baseline=a266dbc4a5ea022c415e0039a2c10abcf3eefd05
+Materialized OpenROAD=305d3ba2ddfd00591924cc586ad408179f566afe
+[INFO][FLOW] Using platform directory /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D
+/workspace/Open3DBench/.contest/OpenROAD-3D/flow/util/generate-vars.sh vars
+OpenROAD 305d3ba2ddfd00591924cc586ad408179f566afe+public.1f73949a82d6 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef/NangateOpenCellLibrary.tech.lef, created 42 layers, 55 vias
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_bottom/NangateOpenCellLibrary.macro.mod.bottom.lef, created 138 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_upper/fakeram45_512x64.upper.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_upper/fakeram45_256x96.upper.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_upper/fakeram45_32x64.upper.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_upper/fakeram45_64x7.upper.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_upper/fakeram45_64x15.upper.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_upper/fakeram45_64x96.upper.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_upper/NangateOpenCellLibrary.macro.mod.upper.lef, created 135 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_bottom/fakeram45_512x64.bottom.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_bottom/fakeram45_256x96.bottom.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_bottom/fakeram45_32x64.bottom.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_bottom/fakeram45_64x7.bottom.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_bottom/fakeram45_64x15.bottom.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D/lef_bottom/fakeram45_64x96.bottom.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/bp_multi/tm_baseline_v1/4_1_cts.def
+[INFO ODB-0128] Design: bp_multi_top
+[INFO ODB-0094] 		Created 100000 Insts
+[INFO ODB-0097] 		Created 100000 Nets
+[INFO ODB-0130]     Created 1453 pins.
+[INFO ODB-0131]     Created 134362 components and 723570 component-terminals.
+[INFO ODB-0133]     Created 156186 nets and 460857 connections.
+[INFO ODB-0134] Finished DEF file: /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/bp_multi/tm_baseline_v1/4_1_cts.def
+[INFO][FLOW] Using platform directory /workspace/Open3DBench/.contest/OpenROAD-3D/flow/platforms/nangate45_3D
+mkdir -p /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/bp_multi/tm_baseline_v1 /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/bp_multi/tm_baseline_v1 /workspace/Open3DBench/.contest/flow-work/reports/nangate45_3D/bp_multi/tm_baseline_v1
+( /workspace/Open3DBench/.contest/openroad-build/bin/openroad -exit -no_init  /workspace/Open3DBench/.contest/OpenROAD-3D/flow/scripts/global_route.tcl -metrics /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/bp_multi/tm_baseline_v1/5_1_grt.json) 2>&1 | tee /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/bp_multi/tm_baseline_v1/5_1_grt.tmp.log
+OpenROAD 305d3ba2ddfd00591924cc586ad408179f566afe+public.1f73949a82d6 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+Die-by-die GRT: bottom=135978 upper=3072
+  bottom layers: metal2-metal10
+  upper layers:  metal11-metal20
+Die GRT layer window: metal2-metal10
+Pass1: queued 135978 bottom nets for GRT
+[INFO GRT-0020] Min routing layer: metal2
+[INFO GRT-0021] Max routing layer: metal10
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer metal1  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1350
+[INFO GRT-0088] Layer metal2  Track-Pitch = 0.1900  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal3  Track-Pitch = 0.1400  line-2-Via Pitch: 0.1400
+[INFO GRT-0088] Layer metal4  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal5  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal6  Track-Pitch = 0.2800  line-2-Via Pitch: 0.2800
+[INFO GRT-0088] Layer metal7  Track-Pitch = 0.7995  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal8  Track-Pitch = 0.7995  line-2-Via Pitch: 0.8000
+[INFO GRT-0088] Layer metal9  Track-Pitch = 1.5970  line-2-Via Pitch: 1.6000
+[INFO GRT-0088] Layer metal10 Track-Pitch = 1.5970  line-2-Via Pitch: 1.6000
+[INFO GRT-0003] Macros: 26
+[INFO GRT-0004] Blockages: 1380
+[INFO GRT-0019] Found 751 clock nets.
+[WARNING GRT-0281] Net me/genblk1_0__bp_cce_top/_08032_ has a large fanout of 1079 terminals.
+[WARNING GRT-0281] Net me/genblk1_0__bp_cce_top/_09603_ has a large fanout of 1089 terminals.
+[WARNING GRT-0281] Net me/genblk1_0__bp_cce_top/_12369_ has a large fanout of 1145 terminals.
+[WARNING GRT-0281] Net me/genblk1_0__bp_cce_top/cce_mem_data_cmd_fifo.head_r has a large fanout of 1142 terminals.
+[WARNING GRT-0281] Net me/genblk1_0__bp_cce_top/cce_mem_data_cmd_fifo.v_i has a large fanout of 1146 terminals.
+[WARNING GRT-0281] Net me/genblk1_0__bp_cce_top/mem_cce_data_resp_fifo.head_r has a large fanout of 1086 terminals.
+[WARNING GRT-0281] Net me/lce_data_resp_v_i_to_cce has a large fanout of 1082 terminals.
+[WARNING GRT-0281] Net net641 has a large fanout of 1090 terminals.
+[WARNING GRT-0281] Net rof1_0__core/fe/icache_1/_09074_ has a large fanout of 1027 terminals.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 1146
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+metal1     Horizontal          0             0          0.00%
+metal2     Vertical      1012682        472694          53.32%
+metal3     Horizontal    1373472        675701          50.80%
+metal4     Vertical       687254        337388          50.91%
+metal5     Horizontal     797103        391437          50.89%
+metal6     Vertical       797103        391437          50.89%
+metal7     Horizontal     278721        122202          56.16%
+metal8     Vertical       278721        122202          56.16%
+metal9     Horizontal     139221         78120          43.89%
+metal10    Vertical       134987         77266          42.76%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/2
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_0_clk_i_regs
+[INFO GRT-0102] Start extra iteration 1/2
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_1_0_0_clk_i_regs
+[INFO GRT-0102] Start extra iteration 1/2
+[WARNING GRT-0273] Disabled NDR (to reduce congestion) for net: clknet_1_1_0_clk_i_regs
+[INFO GRT-0102] Start extra iteration 1/2
+[INFO GRT-0102] Start extra iteration 2/2
+[INFO GRT-0197] Via related to pin nodes: 385725
+[INFO GRT-0198] Via related Steiner nodes: 17024
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 558438
+[INFO GRT-0112] Final usage 3D: 2869734
+[INFO GRT-0718] Validated pin coverage for 135978 die-local nets.
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+metal1               0             0            0.00%             0 /  0 /  0
+metal2          472694        260358           55.08%             1 /  3 / 89
+metal3          675701        367569           54.40%             3 /  0 / 176
+metal4          337388        152445           45.18%             0 /  4 / 59
+metal5          391437        159607           40.77%             4 /  0 / 107
+metal6          391437        152993           39.08%             0 /  2 / 46
+metal7          122202         35154           28.77%             2 /  0 / 39
+metal8          122202         34493           28.23%             0 /  1 /  9
+metal9           78120         15431           19.75%             2 /  0 / 43
+metal10          77266         16370           21.19%             0 /  1 /  7
+---------------------------------------------------------------------------------------
+Total          2668447       1194420           44.76%            12 / 11 / 575
+
+[INFO GRT-0018] Total wirelength: 4429715 um
+[INFO GRT-0014] Routed nets: 135978
+[WARNING GRT-0704] Try reduce the layer adjustment from 50% to 14%
+[WARNING GRT-0115] Global routing finished with congestion. Check the congestion regions in the DRC Viewer.
+[INFO GRT-0303] Global routing runtime = 00:00:21
+Die-isolated subprocess pass upper (metal11-metal20) -> /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/bp_multi/tm_baseline_v1/route_upper.guide
+Merging 2 guide files -> /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/bp_multi/tm_baseline_v1/route.guide
+Using algorithm-native pin access; guide-file repair is not part of this flow
+Checking raw merged guide layers without mutation
+Validating merged HBT/die guides in /workspace/Open3DBench/.contest/flow-work/results/nangate45_3D/bp_multi/tm_baseline_v1
+Loading merged guides into ODB via subprocess
+mv /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/bp_multi/tm_baseline_v1/5_1_grt.tmp.log /workspace/Open3DBench/.contest/flow-work/logs/nangate45_3D/bp_multi/tm_baseline_v1/5_1_grt.log
+GRT submission ready: /workspace/Open3DBench/output/bp_multi/tm_baseline_v1
+MEASURE|rc=0|wall_s=381|peak_bytes=3555340288
+=== [2026-10-09 02:07:04] bp_multi run-grt END rc=0 ===
