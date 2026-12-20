@@ -1,0 +1,5 @@
+#define OPENROAD_VERSION "305d3ba2ddfd00591924cc586ad408179f566afe+public.7802da53f800+engine_v1_3"
+
+#define OPENROAD_GIT_DESCRIBE ""
+
+/* #undef BUILD_OPENPHYSYN */

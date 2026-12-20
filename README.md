@@ -1,3 +1,9 @@
+# 3D Global Routing — VLSI CAD Course Project
+
+Participant implementation and reproduction instructions: **[course_project_2026/README.md](course_project_2026/README.md)**.
+
+The course directory contains our bounded-pattern FastRoute changes, input-feature resource policy, strict two-HBT sharing, native execution extensions, and archived evaluation evidence. Existing upstream source and earlier history are retained below. The Git tree is a source distribution; compiled runtime restoration/build instructions are documented separately.
+
 # 2026 EDA Elite Challenge: Timing-Driven 3D Global Routing with Hybrid Bonding Co-Optimization for Face-to-Face-Bonded 3D-IC
 
 This repository provides the public code, benchmark interface, and baseline for the **2026 China Graduate IC Innovation Competition - EDA Elite Challenge**.

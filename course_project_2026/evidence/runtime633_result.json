@@ -1,0 +1,321 @@
+{
+  "job": 40870,
+  "state": "DONE",
+  "comparison.json": {
+    "status": "success",
+    "GRT_calls": 2,
+    "DRT_calls": 0,
+    "guest_unchanged": true,
+    "protected_changes": 0,
+    "calibrated_program_unchanged": true,
+    "programs_unchanged": true
+  },
+  "experiment/comparison.json": {
+    "status": "success",
+    "GRT_calls": 2,
+    "DRT_calls": 0,
+    "wall_seconds": 27.268749840557575,
+    "cases": {
+      "bp_be": {
+        "summary": {
+          "control": {
+            "entry_seconds": [
+              15.44639652967453
+            ],
+            "median_seconds": 15.44639652967453,
+            "paired_delta_seconds": [
+              0.0
+            ],
+            "median_paired_delta_seconds": 0.0,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -0.0,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          }
+        }
+      },
+      "bp_fe": {
+        "summary": {
+          "control": {
+            "entry_seconds": [
+              11.680785417556763
+            ],
+            "median_seconds": 11.680785417556763,
+            "paired_delta_seconds": [
+              0.0
+            ],
+            "median_paired_delta_seconds": 0.0,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -0.0,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          }
+        }
+      }
+    },
+    "rows": [
+      {
+        "case": "bp_be",
+        "round": 1,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 15.44639652967453,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.249385,
+          "gate_wait_seconds": 0.001382,
+          "load_before_import_seconds": 1.143435,
+          "import_seconds": 1.208412,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_liberty": [
+              0.349966
+            ],
+            "fused_lefs": [
+              0.040377
+            ],
+            "fused_def": [
+              0.333149
+            ],
+            "mls90_constrained_sdc": [
+              0.158573
+            ],
+            "async272_metadata": [
+              0.009309
+            ],
+            "mls90_select_apply": [
+              1.284835
+            ],
+            "fused_cts_write": [
+              0.183975
+            ],
+            "fused_sdc": [
+              6.3e-05
+            ],
+            "fused_derate": [
+              0.000651
+            ],
+            "fused_rc": [
+              0.002649
+            ],
+            "load_design": [
+              2.372968,
+              0.685378,
+              0.718492
+            ],
+            "global_route_bottom": [
+              4.77339
+            ],
+            "merge_guides": [
+              0.58875
+            ],
+            "guide_validation": [
+              1.248142
+            ],
+            "global_route_upper": [
+              1.717927
+            ],
+            "finalize_write_db": [
+              0.393391
+            ]
+          },
+          "shell_stages": {
+            "prepare_flow": 0.4757867380976677,
+            "make_vars": 0.8749060705304146,
+            "grt_make": 12.131251066923141
+          },
+          "constructor_phases": [
+            {
+              "phase": "metadata_admission270",
+              "seconds": 0.033534,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "hbt_inventory",
+              "seconds": 0.101186,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "endpoint_closure214",
+              "seconds": 0.04555,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "structural_inventory",
+              "seconds": 0.444993,
+              "pin_lookups": 1507
+            },
+            {
+              "phase": "select_python",
+              "seconds": 0.324743,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "batch_pinlookup",
+              "seconds": 6.2e-05,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "batch_begin",
+              "seconds": 0.04999,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "batch_finish",
+              "seconds": 0.06784,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "canonical_def",
+              "seconds": 0.00121,
+              "pin_lookups": 0
+            }
+          ]
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 1,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 11.680785417556763,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.199038,
+          "gate_wait_seconds": 0.001354,
+          "load_before_import_seconds": 0.917238,
+          "import_seconds": 0.75157,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_liberty": [
+              0.344717
+            ],
+            "fused_lefs": [
+              0.040024
+            ],
+            "fused_def": [
+              0.199701
+            ],
+            "mls90_constrained_sdc": [
+              0.018176
+            ],
+            "async272_metadata": [
+              0.00506
+            ],
+            "mls90_select_apply": [
+              1.189865
+            ],
+            "fused_cts_write": [
+              0.117144
+            ],
+            "fused_sdc": [
+              4.7e-05
+            ],
+            "fused_derate": [
+              0.000544
+            ],
+            "fused_rc": [
+              0.002284
+            ],
+            "load_design": [
+              1.927202,
+              0.508354,
+              0.49984
+            ],
+            "global_route_bottom": [
+              3.08239
+            ],
+            "merge_guides": [
+              0.367738
+            ],
+            "guide_validation": [
+              1.198034
+            ],
+            "global_route_upper": [
+              0.537255
+            ],
+            "finalize_write_db": [
+              0.245604
+            ]
+          },
+          "shell_stages": {
+            "prepare_flow": 0.4753953441977501,
+            "make_vars": 0.8766192123293877,
+            "grt_make": 8.51325897872448
+          },
+          "constructor_phases": [
+            {
+              "phase": "metadata_admission270",
+              "seconds": 0.019415,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "hbt_inventory",
+              "seconds": 0.072083,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "endpoint_closure214",
+              "seconds": 0.008259,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "structural_inventory",
+              "seconds": 0.221045,
+              "pin_lookups": 704
+            },
+            {
+              "phase": "select_python",
+              "seconds": 0.280907,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "batch_pinlookup",
+              "seconds": 0.005613,
+              "pin_lookups": 704
+            },
+            {
+              "phase": "batch_begin",
+              "seconds": 0.035017,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "group_construct",
+              "seconds": 0.057584,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "batch_finish",
+              "seconds": 0.041634,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "canonical_def",
+              "seconds": 0.165687,
+              "pin_lookups": 0
+            },
+            {
+              "phase": "die_classifier",
+              "seconds": 0.066943,
+              "pin_lookups": 0
+            }
+          ]
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      }
+    ]
+  }
+}

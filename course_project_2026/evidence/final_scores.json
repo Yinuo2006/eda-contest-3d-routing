@@ -1,0 +1,165 @@
+{
+  "repo": "https://github.com/Yinuo2006/eda-contest-3d-routing",
+  "authors": [
+    {
+      "name": "王一诺",
+      "english": "Yinuo Wang",
+      "student_id": "2400012827"
+    },
+    {
+      "name": "杨睿浩",
+      "english": "Ruihao Yang",
+      "student_id": "2400012885"
+    }
+  ],
+  "public": [
+    [
+      "ariane133",
+      10.32,
+      2.15,
+      66,
+      0.62,
+      56.13,
+      0
+    ],
+    [
+      "ariane136",
+      -1.96,
+      -9.2,
+      71.21,
+      0.45,
+      8.1,
+      0
+    ],
+    [
+      "bp",
+      23.01,
+      -1.5,
+      60.88,
+      -1.24,
+      72.76,
+      0
+    ],
+    [
+      "bp_fe",
+      30.47,
+      20.99,
+      75.43,
+      0.11,
+      70.92,
+      0
+    ],
+    [
+      "bp_be",
+      21.31,
+      22.89,
+      82.43,
+      2.44,
+      43.4,
+      0
+    ],
+    [
+      "bp_multi",
+      17.04,
+      18.45,
+      62.93,
+      -0.22,
+      76.01,
+      0
+    ],
+    [
+      "swerv_wrapper",
+      -0.44,
+      -0.2,
+      80.3,
+      2.21,
+      19.26,
+      0
+    ],
+    [
+      "bp_quad",
+      33.3,
+      38.94,
+      73.49,
+      -0.3,
+      39.54,
+      0
+    ]
+  ],
+  "columns": [
+    "case",
+    "TNS",
+    "WNS",
+    "Runtime",
+    "Wirelength",
+    "DRC",
+    "HBT"
+  ],
+  "public_mean": [
+    16.631249999999998,
+    11.565,
+    71.58375,
+    0.50875,
+    48.265,
+    0.0
+  ],
+  "public_score": 29.244124999999997,
+  "final_score": 9.496083333333331,
+  "rank": 69,
+  "success": "8/12",
+  "hidden": [
+    "bp_be_scale85",
+    "ariane133_scale85",
+    "bp_be_scale85_invbuf1p5pct",
+    "ariane133_scale85_invbuf1p5pct"
+  ],
+  "bulk": [
+    {
+      "case": "bp_be",
+      "saved": 0.30829641222953796,
+      "faster": 3,
+      "pairs": 4,
+      "control": 16.789330296218395,
+      "trial": 16.410290230065584,
+      "conditional_points": 0.11010586151054927
+    },
+    {
+      "case": "bp_fe",
+      "saved": 0.0715835951268673,
+      "faster": 2,
+      "pairs": 4,
+      "control": 12.18395622074604,
+      "trial": 12.03397487476468,
+      "conditional_points": 0.05113113937633378
+    },
+    {
+      "case": "bp_multi",
+      "saved": 1.0574474893510342,
+      "faster": 2,
+      "pairs": 2,
+      "control": 29.786756686866283,
+      "trial": 28.72930919751525,
+      "conditional_points": 0.35248249645034474
+    },
+    {
+      "case": "swerv_wrapper",
+      "saved": 0.6225199066102505,
+      "faster": 1,
+      "pairs": 2,
+      "control": 22.393567886203527,
+      "trial": 21.771047979593277,
+      "conditional_points": 0.15562997665256262
+    },
+    {
+      "case": "bp",
+      "saved": 2.258020382374525,
+      "faster": 2,
+      "pairs": 2,
+      "control": 58.871177826076746,
+      "trial": 56.61315744370222,
+      "conditional_points": 0.35281568474601954
+    }
+  ],
+  "provenance": "Final competition table transcribed from the user; local experiments from archived JSON, no new EDA runs.",
+  "frozen_zip_sha256": "fdf87c62026ebdbe89264086a48bdc52487efc5bc37a1b326ce11997659db341"
+}

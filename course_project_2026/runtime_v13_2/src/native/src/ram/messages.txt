@@ -1,0 +1,27 @@
+RAM 0001 ram.tcl:22                The -mask_size argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L22
+RAM 0002 ram.tcl:28                The -word_size argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L28
+RAM 0003 ram.cpp:630               Generating {} INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.cpp#L630
+RAM 0004 ram.i:50                  Storage cell {} can't be found ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.i#L50
+RAM 0005 ram.tcl:153               The -power_pin argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L153
+RAM 0006 ram.tcl:159               The -ground_pin argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L159
+RAM 0007 ram.i:61                  Tristate cell {} can't be found ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.i#L61
+RAM 0008 ram.i:72                  Inv cell {} can't be found ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.i#L72
+RAM 0009 ram.tcl:165               The -routing_layer argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L165
+RAM 0010 ram.cpp:385               Can't find {} cell ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.cpp#L385
+RAM 0011 ram.cpp:82                term {} of cell {} not found. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.cpp#L82
+RAM 0012 ram.tcl:169               -routing_layer is not a list of 2 values ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L169
+RAM 0013 ram.tcl:178               The -ver_layer argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L178
+RAM 0014 ram.tcl:182               -ver_layer is not a list of 2 values ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L182
+RAM 0015 ram.tcl:192               The -hor_layer argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L192
+RAM 0016 ram.cpp:387               Selected {} cell {} INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.cpp#L387
+RAM 0017 ram.tcl:196               -hor_layer is not a list of 2 values ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L196
+RAM 0018 ram.tcl:206               The -filler_cells argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L206
+RAM 0019 ram.i:83                  Tapcell {} can't be found ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.i#L83
+RAM 0020 ram.tcl:109               A design is already loaded. Cannot generate RAM ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L109
+RAM 0021 ram.tcl:68                The -max_tap_dist argument must be specified with tapcell. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L68
+RAM 0022 ram.tcl:72                No tapcell is specified.        The generated layout may not pass Design Rule Checks. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L72
+RAM 0023 ram.cpp:985               Unable to open file {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.cpp#L985
+RAM 0024 ram.cpp:990               Behavioral Verilog written for {} INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.cpp#L990
+RAM 0025 ram.cpp:625               The ram generator currently only supports 1 read port. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.cpp#L625
+RAM 0026 ram.tcl:32                The -word_size ($word_size) must be divisible by -mask_size ($mask_size). ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L32
+RAM 0027 ram.tcl:38                The -num_words argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/ram/src/ram.tcl#L38

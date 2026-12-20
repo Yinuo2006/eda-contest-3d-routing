@@ -1,0 +1,921 @@
+{
+  "historical_same_kernel_stage_profile": [
+    {
+      "case": "bp_be",
+      "stages": [
+        {
+          "layers": 10,
+          "rows": [
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 1.2500437340000001,
+              "own_seconds": 1.2500437340000001
+            },
+            {
+              "stage": "maze_2d",
+              "calls": 3,
+              "inclusive_seconds": 0.845602655,
+              "own_seconds": 0.845602655
+            },
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 0.369989678,
+              "own_seconds": 0.369989678
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 0.359892977,
+              "own_seconds": 0.359892977
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.138871366,
+              "own_seconds": 0.138871366
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.137384777,
+              "own_seconds": 0.137384777
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.088828472,
+              "own_seconds": 0.088828472
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 3.516687153,
+              "own_seconds": 0.08249520700000001
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.076280472,
+              "own_seconds": 0.076280472
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.068517958,
+              "own_seconds": 0.068517958
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.044789502,
+              "own_seconds": 0.044789502
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.023985583,
+              "own_seconds": 0.023985583
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.015395288,
+              "own_seconds": 0.015395288
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.014609484,
+              "own_seconds": 0.014609484
+            }
+          ]
+        },
+        {
+          "layers": 20,
+          "rows": [
+            {
+              "stage": "maze_3d",
+              "calls": 2,
+              "inclusive_seconds": 0.977032833,
+              "own_seconds": 0.977032833
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 0.050318122,
+              "own_seconds": 0.050318122
+            },
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 0.030207703,
+              "own_seconds": 0.030207703
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 1.098425556,
+              "own_seconds": 0.009766243999999924
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.006684913,
+              "own_seconds": 0.006684913
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.006237665,
+              "own_seconds": 0.006237665
+            },
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 0.006237024000000001,
+              "own_seconds": 0.006237024000000001
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.004692109,
+              "own_seconds": 0.004692109
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.002761439,
+              "own_seconds": 0.002761439
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.002625904,
+              "own_seconds": 0.002625904
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.000690332,
+              "own_seconds": 0.000690332
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.00046094,
+              "own_seconds": 0.00046094
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.000457551,
+              "own_seconds": 0.000457551
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.000252777,
+              "own_seconds": 0.000252777
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "bp_fe",
+      "stages": [
+        {
+          "layers": 10,
+          "rows": [
+            {
+              "stage": "maze_2d",
+              "calls": 4,
+              "inclusive_seconds": 0.8414018919999999,
+              "own_seconds": 0.8414018919999999
+            },
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 0.756455407,
+              "own_seconds": 0.756455407
+            },
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 0.20715572100000001,
+              "own_seconds": 0.20715572100000001
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 0.207130172,
+              "own_seconds": 0.207130172
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.080994394,
+              "own_seconds": 0.080994394
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.075673815,
+              "own_seconds": 0.075673815
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 2.412957668,
+              "own_seconds": 0.05507495700000087
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.049386557,
+              "own_seconds": 0.049386557
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.046100872,
+              "own_seconds": 0.046100872
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.043156408,
+              "own_seconds": 0.043156408
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.022685369,
+              "own_seconds": 0.022685369
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.012074593,
+              "own_seconds": 0.012074593
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.009040772,
+              "own_seconds": 0.009040772
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.006626739,
+              "own_seconds": 0.006626739
+            }
+          ]
+        },
+        {
+          "layers": 20,
+          "rows": [
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 0.050690293000000004,
+              "own_seconds": 0.050690293000000004
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 0.041355027,
+              "own_seconds": 0.041355027
+            },
+            {
+              "stage": "maze_2d",
+              "calls": 2,
+              "inclusive_seconds": 0.027166388,
+              "own_seconds": 0.027166388
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 0.150048726,
+              "own_seconds": 0.00873985499999999
+            },
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 0.005113538,
+              "own_seconds": 0.005113538
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.004487024,
+              "own_seconds": 0.004487024
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.004269779,
+              "own_seconds": 0.004269779
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.003273718,
+              "own_seconds": 0.003273718
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.001891139,
+              "own_seconds": 0.001891139
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.001785784,
+              "own_seconds": 0.001785784
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.00038811,
+              "own_seconds": 0.00038811
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.000366411,
+              "own_seconds": 0.000366411
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.00032745,
+              "own_seconds": 0.00032745
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.00019421,
+              "own_seconds": 0.00019421
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "bp_multi",
+      "stages": [
+        {
+          "layers": 10,
+          "rows": [
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 2.03895643,
+              "own_seconds": 2.03895643
+            },
+            {
+              "stage": "maze_2d",
+              "calls": 3,
+              "inclusive_seconds": 1.128288735,
+              "own_seconds": 1.128288735
+            },
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 1.0722748960000001,
+              "own_seconds": 1.0722748960000001
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 0.66913869,
+              "own_seconds": 0.66913869
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.241279145,
+              "own_seconds": 0.241279145
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.232407666,
+              "own_seconds": 0.232407666
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.19591768,
+              "own_seconds": 0.19591768
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 6.199880551,
+              "own_seconds": 0.16935938799999928
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.138196129,
+              "own_seconds": 0.138196129
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.098655943,
+              "own_seconds": 0.098655943
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.094551056,
+              "own_seconds": 0.094551056
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.053979547,
+              "own_seconds": 0.053979547
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.03388856,
+              "own_seconds": 0.03388856
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.032986686,
+              "own_seconds": 0.032986686
+            }
+          ]
+        },
+        {
+          "layers": 20,
+          "rows": [
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 0.23966691500000004,
+              "own_seconds": 0.23966691500000004
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 0.144957561,
+              "own_seconds": 0.144957561
+            },
+            {
+              "stage": "maze_2d",
+              "calls": 2,
+              "inclusive_seconds": 0.042814255,
+              "own_seconds": 0.042814255
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 0.556327636,
+              "own_seconds": 0.034383997000000055
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.020379026,
+              "own_seconds": 0.020379026
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.018690928,
+              "own_seconds": 0.018690928
+            },
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 0.017646124,
+              "own_seconds": 0.017646124
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.017384476,
+              "own_seconds": 0.017384476
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.008381331,
+              "own_seconds": 0.008381331
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.007972684,
+              "own_seconds": 0.007972684
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.001288049,
+              "own_seconds": 0.001288049
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.001180038,
+              "own_seconds": 0.001180038
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.000885014,
+              "own_seconds": 0.000885014
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.000697238,
+              "own_seconds": 0.000697238
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "swerv_wrapper",
+      "stages": [
+        {
+          "layers": 10,
+          "rows": [
+            {
+              "stage": "maze_2d",
+              "calls": 3,
+              "inclusive_seconds": 2.146478482,
+              "own_seconds": 2.146478482
+            },
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 2.009837712,
+              "own_seconds": 2.009837712
+            },
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 0.925862624,
+              "own_seconds": 0.925862624
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 0.724155617,
+              "own_seconds": 0.724155617
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.328439759,
+              "own_seconds": 0.328439759
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 7.11901432,
+              "own_seconds": 0.19107115199999836
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.178810298,
+              "own_seconds": 0.178810298
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.149810852,
+              "own_seconds": 0.149810852
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.11546249,
+              "own_seconds": 0.11546249
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.101317907,
+              "own_seconds": 0.101317907
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.100506744,
+              "own_seconds": 0.100506744
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.064353202,
+              "own_seconds": 0.064353202
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.050944817,
+              "own_seconds": 0.050944817
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.031962664,
+              "own_seconds": 0.031962664
+            }
+          ]
+        },
+        {
+          "layers": 20,
+          "rows": [
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 0.312117943,
+              "own_seconds": 0.312117943
+            },
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 0.110981829,
+              "own_seconds": 0.110981829
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 0.095982903,
+              "own_seconds": 0.095982903
+            },
+            {
+              "stage": "maze_2d",
+              "calls": 2,
+              "inclusive_seconds": 0.040315754999999995,
+              "own_seconds": 0.040315754999999995
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 0.633824763,
+              "own_seconds": 0.029724576999999863
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.011087236,
+              "own_seconds": 0.011087236
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.01086026,
+              "own_seconds": 0.01086026
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.009861642,
+              "own_seconds": 0.009861642
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.004991467,
+              "own_seconds": 0.004991467
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.004811018,
+              "own_seconds": 0.004811018
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.001044936,
+              "own_seconds": 0.001044936
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.000837203,
+              "own_seconds": 0.000837203
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.000738133,
+              "own_seconds": 0.000738133
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.000469861,
+              "own_seconds": 0.000469861
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "bp",
+      "stages": [
+        {
+          "layers": 10,
+          "rows": [
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 4.229042958,
+              "own_seconds": 4.229042958
+            },
+            {
+              "stage": "maze_2d",
+              "calls": 3,
+              "inclusive_seconds": 2.618584658,
+              "own_seconds": 2.618584658
+            },
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 2.1202712779999997,
+              "own_seconds": 2.1202712779999997
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 1.490291019,
+              "own_seconds": 1.490291019
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.589391862,
+              "own_seconds": 0.589391862
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.544926599,
+              "own_seconds": 0.544926599
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.450853336,
+              "own_seconds": 0.450853336
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.362156922,
+              "own_seconds": 0.362156922
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 13.372162999,
+              "own_seconds": 0.2628898339999992
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.23891631,
+              "own_seconds": 0.23891631
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.191441011,
+              "own_seconds": 0.191441011
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.12741019,
+              "own_seconds": 0.12741019
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.078406744,
+              "own_seconds": 0.078406744
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.067580278,
+              "own_seconds": 0.067580278
+            }
+          ]
+        },
+        {
+          "layers": 20,
+          "rows": [
+            {
+              "stage": "pattern_monotonic",
+              "calls": 3,
+              "inclusive_seconds": 0.266794559,
+              "own_seconds": 0.266794559
+            },
+            {
+              "stage": "layer_assignment",
+              "calls": 1,
+              "inclusive_seconds": 0.162283823,
+              "own_seconds": 0.162283823
+            },
+            {
+              "stage": "maze_2d",
+              "calls": 2,
+              "inclusive_seconds": 0.048278864,
+              "own_seconds": 0.048278864
+            },
+            {
+              "stage": "fastroute_run",
+              "calls": 1,
+              "inclusive_seconds": 0.639800238,
+              "own_seconds": 0.04726367900000006
+            },
+            {
+              "stage": "pattern_L_initial",
+              "calls": 1,
+              "inclusive_seconds": 0.025721884,
+              "own_seconds": 0.025721884
+            },
+            {
+              "stage": "rsmt_generation",
+              "calls": 2,
+              "inclusive_seconds": 0.022588403,
+              "own_seconds": 0.022588403
+            },
+            {
+              "stage": "pattern_Z",
+              "calls": 1,
+              "inclusive_seconds": 0.022202266,
+              "own_seconds": 0.022202266
+            },
+            {
+              "stage": "route_export",
+              "calls": 1,
+              "inclusive_seconds": 0.019421593,
+              "own_seconds": 0.019421593
+            },
+            {
+              "stage": "pattern_spiral",
+              "calls": 1,
+              "inclusive_seconds": 0.010360956,
+              "own_seconds": 0.010360956
+            },
+            {
+              "stage": "pattern_L_reroute",
+              "calls": 1,
+              "inclusive_seconds": 0.009958441,
+              "own_seconds": 0.009958441
+            },
+            {
+              "stage": "convert_maze",
+              "calls": 1,
+              "inclusive_seconds": 0.001646902,
+              "own_seconds": 0.001646902
+            },
+            {
+              "stage": "pin_coverage",
+              "calls": 1,
+              "inclusive_seconds": 0.001466092,
+              "own_seconds": 0.001466092
+            },
+            {
+              "stage": "via_fill",
+              "calls": 1,
+              "inclusive_seconds": 0.001011888,
+              "own_seconds": 0.001011888
+            },
+            {
+              "stage": "route_3d_check",
+              "calls": 1,
+              "inclusive_seconds": 0.000800888,
+              "own_seconds": 0.000800888
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "new_EDA_calls": 0,
+  "current_host_runtime_prediction": false
+}

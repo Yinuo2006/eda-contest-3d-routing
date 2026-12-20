@@ -1,0 +1,161 @@
+{
+  "state": "DONE",
+  "comparison.json": {
+    "status": "success",
+    "guest_unchanged": true,
+    "protected_changes": 0,
+    "arms": []
+  },
+  "experiment/comparison.json": {
+    "status": "success",
+    "DRT_calls": 1,
+    "new_DRT_threads": 32,
+    "GRT_entries": 0,
+    "guest_unchanged": true,
+    "all_arms_unchanged": false,
+    "wall_seconds": 863.570151373744,
+    "protected_changes": 0,
+    "arms": [
+      {
+        "case": "bp_be",
+        "role": "inline",
+        "status": "success",
+        "trial_minus_control": {
+          "drc": -75,
+          "drt_wirelength_um": -636.1000000000931,
+          "tns_ns": -0.13000000000010914,
+          "wns_ns": 0.0,
+          "hbt_count": 0,
+          "hbt_excess_count": 0
+        },
+        "quality_score_delta_excluding_Runtime_HBT": 0.09481775265587238,
+        "production_entry_seconds": 15.654037967324257,
+        "entry_delta_seconds": -1.6511970534920692,
+        "metrics": {
+          "drc": 4509,
+          "drt_wirelength_um": 2310161.86,
+          "tns_ns": -5419.62,
+          "wns_ns": -3.33432,
+          "hbt_count": 1105,
+          "hbt_excess_count": 0,
+          "legal": true,
+          "legality_error_count": 0
+        },
+        "thread_evidence": {
+          "actual_DRT_threads_verified": true,
+          "requested": 32,
+          "auxiliary_process_threads_excluded": true,
+          "actual_threads_by_die": {
+            "bottom": [
+              32
+            ],
+            "upper": [
+              32
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "selected_cases": [
+    "bp_be"
+  ],
+  "runtime_gate": {
+    "bp_be": {
+      "passed": true,
+      "paired_delta_seconds": [
+        -1.5701766461133957,
+        -2.001120738685131,
+        -1.6511970534920692
+      ]
+    },
+    "bp_fe": {
+      "passed": false,
+      "paired_delta_seconds": [
+        0.015138998627662659,
+        -0.5873821377754211,
+        -0.308439664542675
+      ]
+    }
+  },
+  "progress": [
+    {
+      "case": "bp_be",
+      "role": "inline",
+      "status": "success",
+      "trial_minus_control": {
+        "drc": -75,
+        "drt_wirelength_um": -636.1000000000931,
+        "tns_ns": -0.13000000000010914,
+        "wns_ns": 0.0,
+        "hbt_count": 0,
+        "hbt_excess_count": 0
+      },
+      "quality_score_delta_excluding_Runtime_HBT": 0.09481775265587238,
+      "production_entry_seconds": 15.654037967324257,
+      "entry_delta_seconds": -1.6511970534920692,
+      "metrics": {
+        "drc": 4509,
+        "drt_wirelength_um": 2310161.86,
+        "tns_ns": -5419.62,
+        "wns_ns": -3.33432,
+        "hbt_count": 1105,
+        "hbt_excess_count": 0,
+        "legal": true,
+        "legality_error_count": 0
+      },
+      "thread_evidence": {
+        "actual_DRT_threads_verified": true,
+        "requested": 32,
+        "auxiliary_process_threads_excluded": true,
+        "actual_threads_by_die": {
+          "bottom": [
+            32
+          ],
+          "upper": [
+            32
+          ]
+        }
+      }
+    }
+  ],
+  "evaluation_started": true,
+  "metrics_ready": true,
+  "post_route": {
+    "final_ODB_count": 1,
+    "SPEF_files": 1,
+    "STA_report_started": true
+  },
+  "ready_metrics": {
+    "drc": 4509,
+    "drt_wirelength_um": 2310161.86,
+    "hbt_count": 1105,
+    "hbt_excess_count": 0,
+    "legal": true,
+    "legality_error_count": 0,
+    "tns_ns": -5419.62,
+    "wns_ns": -3.33432
+  },
+  "routing": [
+    {
+      "die": "bottom",
+      "iteration": 2,
+      "completion": 100,
+      "transient_violations": 5335,
+      "threads": [
+        32
+      ],
+      "explicit_crash": false
+    },
+    {
+      "die": "upper",
+      "iteration": 2,
+      "completion": 100,
+      "transient_violations": 5415,
+      "threads": [
+        32
+      ],
+      "explicit_crash": false
+    }
+  ]
+}

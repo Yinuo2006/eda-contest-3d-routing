@@ -1,0 +1,26 @@
+GUI 0019 web.tcl:119               Display option must have 2 elements {control name} {value}. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.tcl#L119
+WEB 0001 web.cpp:1045              Server starting on {} with {} threads... INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.cpp#L1045
+WEB 0002 web.cpp:1093              Server error : {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.cpp#L1093
+WEB 0003 web.cpp:1075              Shutting down... INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.cpp#L1075
+WEB 0004 web.cpp:1041              Serving static files from {} INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.cpp#L1041
+WEB 0005 web.cpp:1091              Server stopped. INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.cpp#L1091
+WEB 0010 web.cpp:938               Failed to open acceptor: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.cpp#L938
+WEB 0011 web.cpp:943               Failed to set reuse_address option: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.cpp#L943
+WEB 0012 search.cpp:459            Search::updateFills took {}ms INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/search.cpp#L459
+WEB 0013 search.cpp:488            Search::updateInsts took {}ms INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/search.cpp#L488
+WEB 0014 search.cpp:519            Search::updateBlockages took {}ms INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/search.cpp#L519
+WEB 0015 search.cpp:563            Search::updateObstructions took {}ms INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/search.cpp#L563
+WEB 0016 search.cpp:591            Search::updateRows took {}ms INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/search.cpp#L591
+WEB 0017 web.cpp:949               Failed to bind to endpoint: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.cpp#L949
+WEB 0018 web.cpp:955               Failed to listen: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.cpp#L955
+WEB 0019 web.tcl:18                -dir is required: pass the path to the web assets directory. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.tcl#L18
+WEB 0020 tile_generator.cpp:1691   No design loaded. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/tile_generator.cpp#L1691
+WEB 0021 tile_generator.cpp:1723   Invalid image dimensions. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/tile_generator.cpp#L1723
+WEB 0022 tile_generator.cpp:1730   Image dimensions {}x{} exceed max {}; clamping. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/tile_generator.cpp#L1730
+WEB 0023 tile_generator.cpp:1847   PNG encode error: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/tile_generator.cpp#L1847
+WEB 0024 tile_generator.cpp:1852   Saved {}x{} image to {} INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/tile_generator.cpp#L1852
+WEB 0025 web.tcl:47                Resolution too high for design, defaulting to ${res_per_pixel}um per pixel WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.tcl#L47
+WEB 0026 web.tcl:55                Area must contain 4 elements. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.tcl#L55
+WEB 0027 web.tcl:62                Cannot set -width if -resolution has already been specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.tcl#L62
+WEB 0028 web.tcl:96                Display option must have 2 elements {control} {value}. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.tcl#L96
+WEB 0029 web.tcl:67                Specified -width cannot be zero. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/web/src/web.tcl#L67

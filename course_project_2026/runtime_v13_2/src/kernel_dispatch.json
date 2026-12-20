@@ -1,0 +1,39 @@
+{
+  "status": "success",
+  "historical_policy_ID": "far8",
+  "canonical_reproduction_binary_sha256": "bac5d6019768deec4ec7582300af3f9c59351aa9d50132c7b6a8b457269a373b",
+  "effective_search_chain": [
+    "BatchIntegration",
+    "planned_search43",
+    "planned_search36",
+    "planned_search"
+  ],
+  "legacy_exterior_helper": "planned_search43",
+  "legacy_exterior_helper_executed": true,
+  "selector_marker_is_execution_proof": false,
+  "effective_features": [
+    "bounded pattern kernel",
+    "all eligible retry pool",
+    "feedback every eight nets",
+    "bounded exterior Z at distances 8 and 16"
+  ],
+  "generated_source_sha256": {
+    "src/grt/src/fastroute/src/FastRoute.cpp": "8a05c12c96834705f6b01c35cafe1a5684c03be61a49f89b07e446de2fbc3cb5",
+    "src/grt/src/fastroute/src/graph2d.cpp": "827c5b6cc8fb414e8914b6a0d9d7991fbe6cf42368438435a230df65acb1505e",
+    "src/grt/src/fastroute/src/BatchIntegration.inc": "e3f5d608930c64714ce221519bd6191a1392386a9d83118b6f281af8603bb014",
+    "src/grt/src/fastroute/include/BatchMaze.h": "b38fc2936d8a8ad87197a9dd0286f079a4bfd694a28246407177f645548177a3",
+    "src/grt/src/fastroute/include/RetryBatch39.h": "5fc2f5edf3f872064e464dda80dc2e24ff9e3d599d8c83ee8c3ee55e12da30a7"
+  },
+  "website_upload": false,
+  "parent_generated_source_sha256": {
+    "src/grt/src/fastroute/src/FastRoute.cpp": "a4149596a79aa94b80310b99a9c7493f065996fb07bb718ceb82cba9c17fdc25",
+    "src/grt/src/fastroute/src/graph2d.cpp": "827c5b6cc8fb414e8914b6a0d9d7991fbe6cf42368438435a230df65acb1505e",
+    "src/grt/src/fastroute/src/BatchIntegration.inc": "e3f5d608930c64714ce221519bd6191a1392386a9d83118b6f281af8603bb014",
+    "src/grt/src/fastroute/include/BatchMaze.h": "b38fc2936d8a8ad87197a9dd0286f079a4bfd694a28246407177f645548177a3",
+    "src/grt/src/fastroute/include/RetryBatch39.h": "5fc2f5edf3f872064e464dda80dc2e24ff9e3d599d8c83ee8c3ee55e12da30a7"
+  },
+  "capacity_policy_extension": "Frozen native coarse pin/wire pressure rule; .75/.80 captured before rounding",
+  "parent_reproduction_binary_sha256": "629eba6dd69c7c25efdcaf7fe351b548633aa5b689d65bc49d209f590e506ace",
+  "frontend_extension": "Native feature-only tree policy, no history or case-name selection",
+  "tree_policy": "Native high-fanout risk gate; Flute at degree<=64 only when no large structural roots; positive default PD otherwise"
+}

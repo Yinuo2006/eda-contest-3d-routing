@@ -1,0 +1,169 @@
+{
+  "job": 40881,
+  "state": "DONE",
+  "comparison.json": {
+    "status": "success",
+    "GRT_calls": 2,
+    "DRT_calls": 0,
+    "guest_unchanged": true,
+    "protected_changes": 0,
+    "calibrated_program_unchanged": true,
+    "programs_unchanged": true
+  },
+  "experiment/comparison.json": {
+    "status": "success",
+    "GRT_calls": 2,
+    "DRT_calls": 0,
+    "wall_seconds": 37.833672769367695,
+    "cases": {
+      "bp_be": {
+        "summary": {
+          "control": {
+            "entry_seconds": [
+              15.250048071146011
+            ],
+            "median_seconds": 15.250048071146011,
+            "paired_delta_seconds": [
+              0.0
+            ],
+            "median_paired_delta_seconds": 0.0,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -0.0,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          }
+        }
+      },
+      "bp_fe": {
+        "summary": {
+          "control": {
+            "entry_seconds": [
+              11.691885232925415
+            ],
+            "median_seconds": 11.691885232925415,
+            "paired_delta_seconds": [
+              0.0
+            ],
+            "median_paired_delta_seconds": 0.0,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -0.0,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          }
+        }
+      }
+    },
+    "rows": [
+      {
+        "case": "bp_be",
+        "round": 1,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 15.250048071146011,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.164131,
+          "gate_wait_seconds": 0.001896,
+          "load_before_import_seconds": 1.193771,
+          "import_seconds": 1.26355,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.322259
+            ],
+            "fused_cts_write": [
+              0.15603
+            ],
+            "runtime636_prepare_bottom": [
+              0.012661
+            ],
+            "global_route_bottom": [
+              4.772387
+            ],
+            "merge_guides": [
+              0.588685
+            ],
+            "guide_validation": [
+              1.163484
+            ],
+            "runtime636_prepare_upper": [
+              0.000359
+            ],
+            "global_route_upper": [
+              1.773175
+            ],
+            "finalize_write_db": [
+              0.392885
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        },
+        "renamed_input_directory_accepted": true
+      },
+      {
+        "case": "bp_fe",
+        "round": 1,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 11.691885232925415,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.193617,
+          "gate_wait_seconds": 0.001372,
+          "load_before_import_seconds": 0.99121,
+          "import_seconds": 0.751851,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.202037
+            ],
+            "fused_cts_write": [
+              0.112146
+            ],
+            "runtime636_prepare_bottom": [
+              0.012373
+            ],
+            "global_route_bottom": [
+              3.145513
+            ],
+            "merge_guides": [
+              0.329341
+            ],
+            "guide_validation": [
+              1.1929
+            ],
+            "runtime636_prepare_upper": [
+              0.000326
+            ],
+            "global_route_upper": [
+              0.524038
+            ],
+            "finalize_write_db": [
+              0.222729
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        },
+        "renamed_input_directory_accepted": true
+      }
+    ]
+  },
+  "experiment/plugin_build.json": {
+    "returncode": 0,
+    "seconds": 10.743275038897991,
+    "sha256": "a0bcc7b12a85f1077f0d47d1c37f645656583d20d447d4023b67da83c0161456",
+    "build_excluded_from_entry": true
+  }
+}

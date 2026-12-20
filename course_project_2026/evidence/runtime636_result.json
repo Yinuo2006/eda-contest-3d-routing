@@ -1,0 +1,885 @@
+{
+  "job": 40876,
+  "state": "DONE",
+  "comparison.json": {
+    "status": "success",
+    "GRT_calls": 16,
+    "DRT_calls": 0,
+    "guest_unchanged": true,
+    "protected_changes": 0,
+    "calibrated_program_unchanged": true,
+    "programs_unchanged": true
+  },
+  "experiment/comparison.json": {
+    "status": "success",
+    "GRT_calls": 16,
+    "DRT_calls": 0,
+    "wall_seconds": 242.80795792490244,
+    "cases": {
+      "bp_be": {
+        "summary": {
+          "control": {
+            "entry_seconds": [
+              16.719640508294106,
+              17.010833121836185,
+              16.859020084142685,
+              15.847408704459667
+            ],
+            "median_seconds": 16.789330296218395,
+            "paired_delta_seconds": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_paired_delta_seconds": 0.0,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -0.0,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          },
+          "bulk": {
+            "entry_seconds": [
+              16.41026082634926,
+              16.703619979321957,
+              16.41031963378191,
+              16.40832633525133
+            ],
+            "median_seconds": 16.410290230065584,
+            "paired_delta_seconds": [
+              -0.3093796819448471,
+              -0.3072131425142288,
+              -0.448700450360775,
+              0.5609176307916641
+            ],
+            "median_paired_delta_seconds": -0.30829641222953796,
+            "paired_faster": 3,
+            "conditional_case_Runtime_points": 0.11010586151054927,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          }
+        }
+      },
+      "bp_fe": {
+        "summary": {
+          "control": {
+            "entry_seconds": [
+              11.621892429888248,
+              12.64375738799572,
+              12.490570671856403,
+              11.877341769635677
+            ],
+            "median_seconds": 12.18395622074604,
+            "paired_delta_seconds": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_paired_delta_seconds": 0.0,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -0.0,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          },
+          "bulk": {
+            "entry_seconds": [
+              12.029207192361355,
+              12.339189410209656,
+              11.428117752075195,
+              12.038742557168007
+            ],
+            "median_seconds": 12.03397487476468,
+            "paired_delta_seconds": [
+              0.4073147624731064,
+              -0.30456797778606415,
+              -1.062452919781208,
+              0.16140078753232956
+            ],
+            "median_paired_delta_seconds": -0.0715835951268673,
+            "paired_faster": 2,
+            "conditional_case_Runtime_points": 0.05113113937633378,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          }
+        }
+      }
+    },
+    "rows": [
+      {
+        "case": "bp_be",
+        "round": 1,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 16.719640508294106,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.376213,
+          "gate_wait_seconds": 0.002052,
+          "load_before_import_seconds": 1.265377,
+          "import_seconds": 1.260491,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.357026
+            ],
+            "fused_cts_write": [
+              0.24122
+            ],
+            "global_route_bottom": [
+              5.143951
+            ],
+            "merge_guides": [
+              0.678986
+            ],
+            "guide_validation": [
+              1.374921
+            ],
+            "global_route_upper": [
+              1.71593
+            ],
+            "finalize_write_db": [
+              0.491158
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 1,
+        "profile": "bulk",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 16.41026082634926,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.355579,
+          "gate_wait_seconds": 0.001994,
+          "load_before_import_seconds": 1.259887,
+          "import_seconds": 1.278484,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.359999
+            ],
+            "fused_cts_write": [
+              0.228612
+            ],
+            "runtime636_prepare_bottom": [
+              0.012914
+            ],
+            "global_route_bottom": [
+              5.126507
+            ],
+            "merge_guides": [
+              0.6523
+            ],
+            "guide_validation": [
+              1.35431
+            ],
+            "runtime636_prepare_upper": [
+              0.000373
+            ],
+            "global_route_upper": [
+              1.733786
+            ],
+            "finalize_write_db": [
+              0.482364
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 2,
+        "profile": "bulk",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 16.703619979321957,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.358088,
+          "gate_wait_seconds": 0.001988,
+          "load_before_import_seconds": 1.284839,
+          "import_seconds": 1.281979,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.357947
+            ],
+            "fused_cts_write": [
+              0.231852
+            ],
+            "runtime636_prepare_bottom": [
+              0.01273
+            ],
+            "global_route_bottom": [
+              5.154753
+            ],
+            "merge_guides": [
+              0.652819
+            ],
+            "guide_validation": [
+              1.35683
+            ],
+            "runtime636_prepare_upper": [
+              0.000382
+            ],
+            "global_route_upper": [
+              1.744171
+            ],
+            "finalize_write_db": [
+              0.484508
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 2,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 17.010833121836185,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.381432,
+          "gate_wait_seconds": 0.001937,
+          "load_before_import_seconds": 1.288039,
+          "import_seconds": 1.278673,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.351769
+            ],
+            "fused_cts_write": [
+              0.229343
+            ],
+            "global_route_bottom": [
+              5.157985
+            ],
+            "merge_guides": [
+              0.653558
+            ],
+            "guide_validation": [
+              1.380075
+            ],
+            "global_route_upper": [
+              1.81548
+            ],
+            "finalize_write_db": [
+              0.493727
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 3,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 16.859020084142685,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.352349,
+          "gate_wait_seconds": 0.002033,
+          "load_before_import_seconds": 1.248659,
+          "import_seconds": 1.274137,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.351505
+            ],
+            "fused_cts_write": [
+              0.23333
+            ],
+            "global_route_bottom": [
+              5.136196
+            ],
+            "merge_guides": [
+              0.595579
+            ],
+            "guide_validation": [
+              1.351082
+            ],
+            "global_route_upper": [
+              1.730019
+            ],
+            "finalize_write_db": [
+              0.487973
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 3,
+        "profile": "bulk",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 16.41031963378191,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.333224,
+          "gate_wait_seconds": 0.001983,
+          "load_before_import_seconds": 1.266793,
+          "import_seconds": 1.275266,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.356193
+            ],
+            "fused_cts_write": [
+              0.234157
+            ],
+            "runtime636_prepare_bottom": [
+              0.01282
+            ],
+            "global_route_bottom": [
+              5.165199
+            ],
+            "merge_guides": [
+              0.58206
+            ],
+            "guide_validation": [
+              1.332162
+            ],
+            "runtime636_prepare_upper": [
+              0.00038
+            ],
+            "global_route_upper": [
+              1.740879
+            ],
+            "finalize_write_db": [
+              0.49224
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 4,
+        "profile": "bulk",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 16.40832633525133,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.367813,
+          "gate_wait_seconds": 0.001959,
+          "load_before_import_seconds": 1.258479,
+          "import_seconds": 1.27582,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.355297
+            ],
+            "fused_cts_write": [
+              0.237539
+            ],
+            "runtime636_prepare_bottom": [
+              0.012931
+            ],
+            "global_route_bottom": [
+              5.157178
+            ],
+            "merge_guides": [
+              0.676689
+            ],
+            "guide_validation": [
+              1.366501
+            ],
+            "runtime636_prepare_upper": [
+              0.000396
+            ],
+            "global_route_upper": [
+              1.74615
+            ],
+            "finalize_write_db": [
+              0.493568
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 4,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 15.847408704459667,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.296852,
+          "gate_wait_seconds": 0.001389,
+          "load_before_import_seconds": 1.143023,
+          "import_seconds": 1.23718,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.335871
+            ],
+            "fused_cts_write": [
+              0.181431
+            ],
+            "global_route_bottom": [
+              4.929033
+            ],
+            "merge_guides": [
+              0.611493
+            ],
+            "guide_validation": [
+              1.295795
+            ],
+            "global_route_upper": [
+              1.718568
+            ],
+            "finalize_write_db": [
+              0.395875
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 1,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 11.621892429888248,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.22973,
+          "gate_wait_seconds": 0.001413,
+          "load_before_import_seconds": 0.920537,
+          "import_seconds": 0.761332,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.201913
+            ],
+            "fused_cts_write": [
+              0.109124
+            ],
+            "global_route_bottom": [
+              3.153661
+            ],
+            "merge_guides": [
+              0.393878
+            ],
+            "guide_validation": [
+              1.228644
+            ],
+            "global_route_upper": [
+              0.54633
+            ],
+            "finalize_write_db": [
+              0.250961
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 1,
+        "profile": "bulk",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 12.029207192361355,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.280126,
+          "gate_wait_seconds": 0.002381,
+          "load_before_import_seconds": 1.009018,
+          "import_seconds": 0.784432,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.203576
+            ],
+            "fused_cts_write": [
+              0.142119
+            ],
+            "runtime636_prepare_bottom": [
+              0.009082
+            ],
+            "global_route_bottom": [
+              3.370906
+            ],
+            "merge_guides": [
+              0.425145
+            ],
+            "guide_validation": [
+              1.279084
+            ],
+            "runtime636_prepare_upper": [
+              0.000396
+            ],
+            "global_route_upper": [
+              0.551105
+            ],
+            "finalize_write_db": [
+              0.295294
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 2,
+        "profile": "bulk",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 12.339189410209656,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.292023,
+          "gate_wait_seconds": 0.001414,
+          "load_before_import_seconds": 1.020266,
+          "import_seconds": 0.786324,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.211796
+            ],
+            "fused_cts_write": [
+              0.140591
+            ],
+            "runtime636_prepare_bottom": [
+              0.009051
+            ],
+            "global_route_bottom": [
+              3.378937
+            ],
+            "merge_guides": [
+              0.422104
+            ],
+            "guide_validation": [
+              1.290728
+            ],
+            "runtime636_prepare_upper": [
+              0.000411
+            ],
+            "global_route_upper": [
+              0.545538
+            ],
+            "finalize_write_db": [
+              0.202243
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 2,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 12.64375738799572,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.279053,
+          "gate_wait_seconds": 0.001921,
+          "load_before_import_seconds": 1.009599,
+          "import_seconds": 0.793086,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.216041
+            ],
+            "fused_cts_write": [
+              0.145541
+            ],
+            "global_route_bottom": [
+              3.365244
+            ],
+            "merge_guides": [
+              0.434888
+            ],
+            "guide_validation": [
+              1.277801
+            ],
+            "global_route_upper": [
+              0.546419
+            ],
+            "finalize_write_db": [
+              0.301469
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 3,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 12.490570671856403,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.28364,
+          "gate_wait_seconds": 0.00137,
+          "load_before_import_seconds": 0.894205,
+          "import_seconds": 0.747511,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.211242
+            ],
+            "fused_cts_write": [
+              0.14221
+            ],
+            "global_route_bottom": [
+              3.341922
+            ],
+            "merge_guides": [
+              0.41892
+            ],
+            "guide_validation": [
+              1.28226
+            ],
+            "global_route_upper": [
+              0.549388
+            ],
+            "finalize_write_db": [
+              0.208576
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 3,
+        "profile": "bulk",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 11.428117752075195,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.25408,
+          "gate_wait_seconds": 0.001579,
+          "load_before_import_seconds": 0.895077,
+          "import_seconds": 0.748654,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.204621
+            ],
+            "fused_cts_write": [
+              0.106344
+            ],
+            "runtime636_prepare_bottom": [
+              0.008935
+            ],
+            "global_route_bottom": [
+              3.197371
+            ],
+            "merge_guides": [
+              0.400256
+            ],
+            "guide_validation": [
+              1.252772
+            ],
+            "runtime636_prepare_upper": [
+              0.000384
+            ],
+            "global_route_upper": [
+              0.543716
+            ],
+            "finalize_write_db": [
+              0.226766
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 4,
+        "profile": "bulk",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 12.038742557168007,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.226107,
+          "gate_wait_seconds": 0.001877,
+          "load_before_import_seconds": 0.933138,
+          "import_seconds": 0.764164,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.207721
+            ],
+            "fused_cts_write": [
+              0.108639
+            ],
+            "runtime636_prepare_bottom": [
+              0.009281
+            ],
+            "global_route_bottom": [
+              3.209261
+            ],
+            "merge_guides": [
+              0.388724
+            ],
+            "guide_validation": [
+              1.225016
+            ],
+            "runtime636_prepare_upper": [
+              0.000378
+            ],
+            "global_route_upper": [
+              0.54036
+            ],
+            "finalize_write_db": [
+              0.247874
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 4,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 11.877341769635677,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.232095,
+          "gate_wait_seconds": 0.001391,
+          "load_before_import_seconds": 0.958365,
+          "import_seconds": 0.760528,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.202875
+            ],
+            "fused_cts_write": [
+              0.110628
+            ],
+            "global_route_bottom": [
+              3.177506
+            ],
+            "merge_guides": [
+              0.397954
+            ],
+            "guide_validation": [
+              1.231051
+            ],
+            "global_route_upper": [
+              0.542188
+            ],
+            "finalize_write_db": [
+              0.248246
+            ]
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      }
+    ]
+  },
+  "experiment/plugin_build.json": {
+    "returncode": 0,
+    "seconds": 12.799102790653706,
+    "sha256": "a0bcc7b12a85f1077f0d47d1c37f645656583d20d447d4023b67da83c0161456",
+    "build_excluded_from_entry": true
+  }
+}

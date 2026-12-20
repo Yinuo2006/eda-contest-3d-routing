@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+/build/
+/native/
+/runtime_v13_2/bin/openroad.real
+/runtime_v13_2/lib/
+/runtime_v13_2/src/native_lib/*.so

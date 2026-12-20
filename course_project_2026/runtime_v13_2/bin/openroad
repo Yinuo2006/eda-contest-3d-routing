@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
+# Build-local ELF dependencies are shipped with this executable. System libraries
+# and Qt plugins come from the official contest image, as in the public baseline.
+unset LD_PRELOAD PYTHONHOME PYTHONPATH
+export LD_LIBRARY_PATH="$root/lib"
+export QT_QPA_PLATFORM=offscreen
+exec "$root/bin/openroad.real" "$@"

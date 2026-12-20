@@ -1,0 +1,1055 @@
+{
+  "job": 40857,
+  "state": "DONE",
+  "comparison.json": {
+    "status": "success",
+    "GRT_calls": 16,
+    "DRT_calls": 0,
+    "guest_unchanged": true,
+    "protected_changes": 0,
+    "calibrated_program_unchanged": true,
+    "programs_unchanged": true
+  },
+  "experiment/comparison.json": {
+    "status": "success",
+    "GRT_calls": 16,
+    "DRT_calls": 0,
+    "wall_seconds": 257.3134826570749,
+    "cases": {
+      "bp_be": {
+        "summary": {
+          "control": {
+            "entry_seconds": [
+              16.807430937886238,
+              15.35037013143301,
+              15.341135986149311,
+              17.652552664279938
+            ],
+            "median_seconds": 16.078900534659624,
+            "paired_delta_seconds": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_paired_delta_seconds": 0.0,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -0.0,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          },
+          "parallel8": {
+            "entry_seconds": [
+              21.423382826149464,
+              20.663226947188377,
+              20.569961488246918,
+              20.212659813463688
+            ],
+            "median_seconds": 20.616594217717648,
+            "paired_delta_seconds": [
+              4.6159518882632256,
+              5.312856815755367,
+              5.228825502097607,
+              2.56010714918375
+            ],
+            "median_paired_delta_seconds": 4.922388695180416,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -1.7579959625644344,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          }
+        }
+      },
+      "bp_fe": {
+        "summary": {
+          "control": {
+            "entry_seconds": [
+              11.833296425640583,
+              11.580926537513733,
+              11.436901845037937,
+              11.47362806648016
+            ],
+            "median_seconds": 11.527277301996946,
+            "paired_delta_seconds": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "median_paired_delta_seconds": 0.0,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -0.0,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          },
+          "parallel8": {
+            "entry_seconds": [
+              16.764897249639034,
+              14.996585488319397,
+              15.0000591725111,
+              15.104730807244778
+            ],
+            "median_seconds": 15.05239498987794,
+            "paired_delta_seconds": [
+              4.931600823998451,
+              3.415658950805664,
+              3.5631573274731636,
+              3.631102740764618
+            ],
+            "median_paired_delta_seconds": 3.5971300341188908,
+            "paired_faster": 0,
+            "conditional_case_Runtime_points": -2.5693785957992077,
+            "website_Runtime_measured": false,
+            "quality_reuse_basis": "identical_whole_ODB_and_guides"
+          }
+        }
+      }
+    },
+    "rows": [
+      {
+        "case": "bp_be",
+        "round": 1,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 16.807430937886238,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.229241,
+          "gate_wait_seconds": 0.001939,
+          "load_before_import_seconds": 1.153069,
+          "import_seconds": 1.466579,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.41328
+            ],
+            "fused_cts_write": [
+              0.231455
+            ],
+            "global_route_bottom": [
+              5.295944
+            ],
+            "merge_guides": [
+              0.537283
+            ],
+            "guide_validation": [
+              1.228296
+            ],
+            "global_route_upper": [
+              1.942224
+            ],
+            "finalize_write_db": [
+              0.512328
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 1,
+              "workers": 1
+            },
+            "global_route.tcl": {
+              "threads": 7,
+              "workers": 1
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 1,
+        "profile": "parallel8",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 21.423382826149464,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.190922,
+          "gate_wait_seconds": 0.001403,
+          "load_before_import_seconds": 1.09757,
+          "import_seconds": 1.270964,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.41836
+            ],
+            "fused_cts_write": [
+              0.233993
+            ],
+            "global_route_bottom": [
+              7.112533
+            ],
+            "merge_guides": [
+              0.571803
+            ],
+            "guide_validation": [
+              1.190233
+            ],
+            "global_route_upper": [
+              1.797592
+            ],
+            "finalize_write_db": [
+              0.39736
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 8,
+              "workers": 8
+            },
+            "global_route.tcl": {
+              "threads": 8,
+              "workers": 8
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 2,
+        "profile": "parallel8",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 20.663226947188377,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.162212,
+          "gate_wait_seconds": 0.002019,
+          "load_before_import_seconds": 1.107206,
+          "import_seconds": 1.328235,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.329399
+            ],
+            "fused_cts_write": [
+              0.188102
+            ],
+            "global_route_bottom": [
+              6.968101
+            ],
+            "merge_guides": [
+              0.581596
+            ],
+            "guide_validation": [
+              1.16142
+            ],
+            "global_route_upper": [
+              1.729189
+            ],
+            "finalize_write_db": [
+              0.449925
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 8,
+              "workers": 8
+            },
+            "global_route.tcl": {
+              "threads": 8,
+              "workers": 8
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 2,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 15.35037013143301,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.223983,
+          "gate_wait_seconds": 0.001361,
+          "load_before_import_seconds": 1.140013,
+          "import_seconds": 1.210556,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.322836
+            ],
+            "fused_cts_write": [
+              0.183457
+            ],
+            "global_route_bottom": [
+              4.816281
+            ],
+            "merge_guides": [
+              0.564083
+            ],
+            "guide_validation": [
+              1.223042
+            ],
+            "global_route_upper": [
+              1.69598
+            ],
+            "finalize_write_db": [
+              0.379757
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 1,
+              "workers": 1
+            },
+            "global_route.tcl": {
+              "threads": 7,
+              "workers": 1
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 3,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 15.341135986149311,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.217326,
+          "gate_wait_seconds": 0.001355,
+          "load_before_import_seconds": 1.152832,
+          "import_seconds": 1.209718,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.329348
+            ],
+            "fused_cts_write": [
+              0.169147
+            ],
+            "global_route_bottom": [
+              4.738027
+            ],
+            "merge_guides": [
+              0.606162
+            ],
+            "guide_validation": [
+              1.216128
+            ],
+            "global_route_upper": [
+              1.701736
+            ],
+            "finalize_write_db": [
+              0.378457
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 1,
+              "workers": 1
+            },
+            "global_route.tcl": {
+              "threads": 7,
+              "workers": 1
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 3,
+        "profile": "parallel8",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 20.569961488246918,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.156876,
+          "gate_wait_seconds": 0.001382,
+          "load_before_import_seconds": 1.072278,
+          "import_seconds": 1.217033,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.327933
+            ],
+            "fused_cts_write": [
+              0.187605
+            ],
+            "global_route_bottom": [
+              7.081813
+            ],
+            "merge_guides": [
+              0.571575
+            ],
+            "guide_validation": [
+              1.156076
+            ],
+            "global_route_upper": [
+              1.716333
+            ],
+            "finalize_write_db": [
+              0.369963
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 8,
+              "workers": 8
+            },
+            "global_route.tcl": {
+              "threads": 8,
+              "workers": 8
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 4,
+        "profile": "parallel8",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 20.212659813463688,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.189547,
+          "gate_wait_seconds": 0.001508,
+          "load_before_import_seconds": 1.084467,
+          "import_seconds": 1.230564,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.327562
+            ],
+            "fused_cts_write": [
+              0.184741
+            ],
+            "global_route_bottom": [
+              6.890756
+            ],
+            "merge_guides": [
+              0.583583
+            ],
+            "guide_validation": [
+              1.188416
+            ],
+            "global_route_upper": [
+              1.731682
+            ],
+            "finalize_write_db": [
+              0.359085
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 8,
+              "workers": 8
+            },
+            "global_route.tcl": {
+              "threads": 8,
+              "workers": 8
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_be",
+        "round": 4,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 17.652552664279938,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 0,
+        "timing": {
+          "check_span_seconds": 1.37231,
+          "gate_wait_seconds": 0.00137,
+          "load_before_import_seconds": 1.119442,
+          "import_seconds": 1.231394,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.407543
+            ],
+            "fused_cts_write": [
+              0.235559
+            ],
+            "global_route_bottom": [
+              5.695538
+            ],
+            "merge_guides": [
+              0.676503
+            ],
+            "guide_validation": [
+              1.371247
+            ],
+            "global_route_upper": [
+              1.942688
+            ],
+            "finalize_write_db": [
+              0.377345
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 1,
+              "workers": 1
+            },
+            "global_route.tcl": {
+              "threads": 7,
+              "workers": 1
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "56955c5ab547cb7f74a159d9463e522bb1acd860d61cb7757a0d29e83489059a",
+          "route.guide": "48b3420ed5198376d13ea87a313ca909bba8dfe0afe84ce8c837747637861b46"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 1,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 11.833296425640583,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.234778,
+          "gate_wait_seconds": 0.002096,
+          "load_before_import_seconds": 0.948471,
+          "import_seconds": 0.971528,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.193755
+            ],
+            "fused_cts_write": [
+              0.119607
+            ],
+            "global_route_bottom": [
+              3.095551
+            ],
+            "merge_guides": [
+              0.364214
+            ],
+            "guide_validation": [
+              1.233636
+            ],
+            "global_route_upper": [
+              0.646157
+            ],
+            "finalize_write_db": [
+              0.325002
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 1,
+              "workers": 1
+            },
+            "global_route.tcl": {
+              "threads": 7,
+              "workers": 1
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 1,
+        "profile": "parallel8",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 16.764897249639034,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.168233,
+          "gate_wait_seconds": 0.000789,
+          "load_before_import_seconds": 0.875582,
+          "import_seconds": 0.759497,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.191897
+            ],
+            "fused_cts_write": [
+              0.14999
+            ],
+            "global_route_bottom": [
+              6.701391
+            ],
+            "merge_guides": [
+              0.356398
+            ],
+            "guide_validation": [
+              1.167054
+            ],
+            "global_route_upper": [
+              0.58308
+            ],
+            "finalize_write_db": [
+              0.226682
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 8,
+              "workers": 8
+            },
+            "global_route.tcl": {
+              "threads": 8,
+              "workers": 8
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 2,
+        "profile": "parallel8",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 14.996585488319397,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.169357,
+          "gate_wait_seconds": 0.001179,
+          "load_before_import_seconds": 0.853792,
+          "import_seconds": 0.761253,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.199986
+            ],
+            "fused_cts_write": [
+              0.111068
+            ],
+            "global_route_bottom": [
+              5.097332
+            ],
+            "merge_guides": [
+              0.341766
+            ],
+            "guide_validation": [
+              1.168469
+            ],
+            "global_route_upper": [
+              0.603664
+            ],
+            "finalize_write_db": [
+              0.227899
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 8,
+              "workers": 8
+            },
+            "global_route.tcl": {
+              "threads": 8,
+              "workers": 8
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 2,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 11.580926537513733,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.254277,
+          "gate_wait_seconds": 0.001378,
+          "load_before_import_seconds": 0.905822,
+          "import_seconds": 0.772513,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.197429
+            ],
+            "fused_cts_write": [
+              0.121255
+            ],
+            "global_route_bottom": [
+              3.024792
+            ],
+            "merge_guides": [
+              0.371266
+            ],
+            "guide_validation": [
+              1.253132
+            ],
+            "global_route_upper": [
+              0.555573
+            ],
+            "finalize_write_db": [
+              0.23054
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 1,
+              "workers": 1
+            },
+            "global_route.tcl": {
+              "threads": 7,
+              "workers": 1
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 3,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 11.436901845037937,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.196057,
+          "gate_wait_seconds": 0.001369,
+          "load_before_import_seconds": 0.901419,
+          "import_seconds": 0.760017,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.195961
+            ],
+            "fused_cts_write": [
+              0.117298
+            ],
+            "global_route_bottom": [
+              3.043722
+            ],
+            "merge_guides": [
+              0.363712
+            ],
+            "guide_validation": [
+              1.194999
+            ],
+            "global_route_upper": [
+              0.535229
+            ],
+            "finalize_write_db": [
+              0.247971
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 1,
+              "workers": 1
+            },
+            "global_route.tcl": {
+              "threads": 7,
+              "workers": 1
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 3,
+        "profile": "parallel8",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 15.0000591725111,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.193638,
+          "gate_wait_seconds": 0.001372,
+          "load_before_import_seconds": 0.858382,
+          "import_seconds": 0.755204,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.201398
+            ],
+            "fused_cts_write": [
+              0.109982
+            ],
+            "global_route_bottom": [
+              5.128836
+            ],
+            "merge_guides": [
+              0.370786
+            ],
+            "guide_validation": [
+              1.192704
+            ],
+            "global_route_upper": [
+              0.586243
+            ],
+            "finalize_write_db": [
+              0.250737
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 8,
+              "workers": 8
+            },
+            "global_route.tcl": {
+              "threads": 8,
+              "workers": 8
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 4,
+        "profile": "parallel8",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 15.104730807244778,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.223213,
+          "gate_wait_seconds": 0.001487,
+          "load_before_import_seconds": 0.911116,
+          "import_seconds": 0.752899,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.197942
+            ],
+            "fused_cts_write": [
+              0.118383
+            ],
+            "global_route_bottom": [
+              5.204451
+            ],
+            "merge_guides": [
+              0.369781
+            ],
+            "guide_validation": [
+              1.222253
+            ],
+            "global_route_upper": [
+              0.577908
+            ],
+            "finalize_write_db": [
+              0.255684
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 8,
+              "workers": 8
+            },
+            "global_route.tcl": {
+              "threads": 8,
+              "workers": 8
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      },
+      {
+        "case": "bp_fe",
+        "round": 4,
+        "profile": "control",
+        "status": "success",
+        "returncode": 0,
+        "entry_seconds": 11.47362806648016,
+        "whole_output_equal_calibrated": true,
+        "added_HBTs": 2,
+        "timing": {
+          "check_span_seconds": 1.245118,
+          "gate_wait_seconds": 0.001368,
+          "load_before_import_seconds": 0.961746,
+          "import_seconds": 0.766544,
+          "checks_begin_before_import": true,
+          "named_spans_seconds": {
+            "fused_def": [
+              0.194925
+            ],
+            "fused_cts_write": [
+              0.107122
+            ],
+            "global_route_bottom": [
+              3.03979
+            ],
+            "merge_guides": [
+              0.330497
+            ],
+            "guide_validation": [
+              1.244202
+            ],
+            "global_route_upper": [
+              0.539848
+            ],
+            "finalize_write_db": [
+              0.222709
+            ]
+          },
+          "processes": {
+            "finalize_die_by_die_grt.tcl": {
+              "threads": 6,
+              "workers": 1
+            },
+            "global_route_single_pass.tcl": {
+              "threads": 1,
+              "workers": 1
+            },
+            "global_route.tcl": {
+              "threads": 7,
+              "workers": 1
+            }
+          }
+        },
+        "optional_checks_executed": true,
+        "output_hashes": {
+          "5_1_grt.odb": "4e9da7b1e311850e67a961bea5a83f039d7667b5b94441490a6a3261f9c7ec25",
+          "route.guide": "b1b7376ccf4c3990c875b3dd7170106e51807ef31de161f4ffe468cfceafac8c"
+        }
+      }
+    ]
+  }
+}

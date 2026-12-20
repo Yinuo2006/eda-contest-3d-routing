@@ -1,0 +1,97 @@
+GUI 0001 gui.i:17                  Command {} is not usable in non-GUI mode INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L17
+GUI 0002 gui.i:23                  No database loaded ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L23
+GUI 0003 gui.i:34                  No database loaded ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L34
+GUI 0004 chartsWidget.cpp:319      {} is not a recognized mode ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/chartsWidget.cpp#L319
+GUI 0005 gui.i:38                  No chip loaded ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L38
+GUI 0006 gui.i:42                  No block loaded ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L42
+GUI 0007 gui.i:407                 Unknown display control type: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L407
+GUI 0008 gui.cpp:1474              GUI already active. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1474
+GUI 0009 gui.i:430                 Unknown display control type: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L430
+GUI 0010 gui_utils.cpp:43          File path does not end with a valid extension, new path is: {} WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui_utils.cpp#L43
+GUI 0011 gui_utils.cpp:93          Failed to write image: {} WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui_utils.cpp#L93
+GUI 0012 gui_utils.cpp:98          Image size is not valid: {}px x {}px WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui_utils.cpp#L98
+GUI 0013 displayControls.cpp:1157  Unable to find {} display control at {}. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/displayControls.cpp#L1157
+GUI 0014 displayControls.cpp:1203  Unable to find {} display control at {}. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/displayControls.cpp#L1203
+GUI 0015 gui.cpp:751               No design loaded. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L751
+GUI 0020 gui.tcl:17                The -text argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L17
+GUI 0021 gui.tcl:22                The -script argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L22
+GUI 0022 mainWindow.cpp:945        Button {} already defined. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/mainWindow.cpp#L945
+GUI 0023 mainWindow.cpp:1502       Failed to open help automatically, navigate to: {} WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/mainWindow.cpp#L1502
+GUI 0024 mainWindow.cpp:1309       Ruler with name \"{}\" already exists WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/mainWindow.cpp#L1309
+GUI 0025 mainWindow.cpp:1041       Menu action {} already defined. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/mainWindow.cpp#L1041
+GUI 0026 gui.tcl:48                The -text argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L48
+GUI 0027 gui.tcl:53                The -script argument must be specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L53
+GUI 0028 gui.cpp:1007              {} is not a known map. Valid options are: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1007
+GUI 0029 gui.cpp:1036              {} is not a valid option. Valid options are: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1036
+GUI 0030 drcWidget.cpp:399         Multiple marker categories loaded, only the first one will  WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/drcWidget.cpp#L399
+GUI 0032 drcWidget.cpp:369         Unable to determine type of {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/drcWidget.cpp#L369
+GUI 0033 descriptor_registry.cpp:95 No descriptor is registered for type {}. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/descriptor_registry.cpp#L95
+GUI 0034 displayControls.cpp:1215  Found {} controls matching {} at {}. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/displayControls.cpp#L1215
+GUI 0035 gui.cpp:555               Unable to find descriptor for: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L555
+GUI 0036 gui.i:572                 Nothing selected ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L572
+GUI 0037 gui.i:578                 Unknown property: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L578
+GUI 0038 gui.tcl:225               Must specify -type. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L225
+GUI 0039 gui.tcl:253               Cannot use case insensitivity without a name. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L253
+GUI 0040 displayControls.cpp:1178  Unable to find {} display control ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/displayControls.cpp#L1178
+GUI 0041 gui.i:403                 Color is required ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L403
+GUI 0042 painter.cpp:87            Color not recognized: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/painter.cpp#L87
+GUI 0043 painter.cpp:72            Unable to decode color: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/painter.cpp#L72
+GUI 0044 mainWindow.cpp:1266       Label with name \"{}\" already exists WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/mainWindow.cpp#L1266
+GUI 0045 painter.cpp:126           Anchor not recognized: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/painter.cpp#L126
+GUI 0046 gui.tcl:362               -position is required ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L362
+GUI 0047 gui.tcl:366               -position must contain x and y ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L366
+GUI 0048 gui.tcl:101               Area must contain 4 elements. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L101
+GUI 0049 gui.cpp:1547              Cannot generate GIF without GUI enabled ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1547
+GUI 0050 gui.cpp:1575              No design loaded. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1575
+GUI 0051 gui.cpp:1570              GIF not active WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1570
+GUI 0053 descriptor_registry.cpp:67 Unable to find descriptor for: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/descriptor_registry.cpp#L67
+GUI 0054 displayControls.cpp:855   Unknown data type for \"{}\". WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/displayControls.cpp#L855
+GUI 0055 gui.tcl:93                Resolution too high for design, defaulting to ${res_per_pixel}um per pixel WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L93
+GUI 0056 gui.tcl:244               Invalid syntax for -filter. Use -filter attribute=value. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L244
+GUI 0057 displayControls.cpp:775   Unknown data type \"{}\" for \"{}\". WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/displayControls.cpp#L775
+GUI 0058 gui.cpp:1657              GIF not active WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1657
+GUI 0059 gui.cpp:539               Entered attribute {} is not valid. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L539
+GUI 0060 gui.cpp:1055              {} must be a boolean ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1055
+GUI 0061 gui.cpp:1064              {} must be an integer or double ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1064
+GUI 0062 gui.cpp:1073              {} must be an integer or double ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1073
+GUI 0063 gui.cpp:1080              {} must be a string ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1080
+GUI 0064 gui.cpp:764               No design loaded. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L764
+GUI 0066 heatMapCore.cpp:864       Heat map \"{}\" has not been populated with data. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/heatMapCore.cpp#L864
+GUI 0067 gui.tcl:287               Design not loaded. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L287
+GUI 0068 gui.tcl:296               Pin not found. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L296
+GUI 0069 gui.tcl:299               Multiple pin timing cones are not supported. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L299
+GUI 0070 gui.tcl:330               Design not loaded. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L330
+GUI 0071 gui.tcl:337               Unable to find net \ ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L337
+GUI 0072 heatMapCore.cpp:196       \"{}\" is not populated with data. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/heatMapCore.cpp#L196
+GUI 0073 heatMapCore.cpp:201       Unable to open {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/heatMapCore.cpp#L201
+GUI 0074 clockWidget.cpp:1695      Unable to find clock: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/clockWidget.cpp#L1695
+GUI 0075 gui.cpp:185               {} INFO https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L185
+GUI 0076 gui.cpp:188               {} WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L188
+GUI 0077 gui.cpp:192               {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L192
+GUI 0078 layoutViewer.cpp:2313     Failed to write image: {} WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/layoutViewer.cpp#L2313
+GUI 0079 gui.cpp:1591              No design loaded. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1591
+GUI 0080 gui.cpp:1596              No design loaded. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1596
+GUI 0081 gui.cpp:1551              Filename is required to save a GIF. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1551
+GUI 0088 gui.tcl:173               -clock is required ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L173
+GUI 0089 clockWidget.cpp:1715      Unable to find \"{}\" scene ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/clockWidget.cpp#L1715
+GUI 0090 gui.i:666                 Heatmap setting \"{}\" is not a boolean ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L666
+GUI 0091 gui.i:679                 Heatmap setting \"{}\" is not an integer ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L679
+GUI 0092 gui.i:692                 Heatmap setting \"{}\" is not a double ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L692
+GUI 0093 gui.i:705                 Heatmap setting \"{}\" is not a string ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.i#L705
+GUI 0094 layoutViewer.cpp:2251     Resolution results in illegal size (max width/height  WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/layoutViewer.cpp#L2251
+GUI 0095 gui.cpp:1106              {} is not a valid option. Valid options are: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1106
+GUI 0097 chartsWidget.cpp:514      All pins are unconstrained. Cannot plot histogram. Check if  WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/chartsWidget.cpp#L514
+GUI 0099 gui.tcl:108               Cannot set -width if -resolution has already been specified. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L108
+GUI 0100 gui.cpp:365               No instance named {} found. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L365
+GUI 0101 gui.cpp:382               No net named {} found. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L382
+GUI 0102 renderThread.cpp:145      An exception occurred during rendering: {} WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/renderThread.cpp#L145
+GUI 0103 renderThread.cpp:148      An unknown exception occurred during rendering WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/renderThread.cpp#L148
+GUI 0104 drcWidget.cpp:124         No database has been loaded ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/drcWidget.cpp#L124
+GUI 0105 gui.tcl:113               Specified -width cannot be zero. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L113
+GUI 0106 gui.tcl:141               -start, -end, or -add is required ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.tcl#L141
+GUI 0107 gui.cpp:1663              Nothing to save to {}. No frames added to gif. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/gui.cpp#L1663
+GUI 0108 mainWindow.cpp:1930       Unknown filetype: {} ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/mainWindow.cpp#L1930
+GUI 0109 mainWindow.cpp:1920       Timing data is not stored in {} and must be loaded  WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/mainWindow.cpp#L1920
+GUI 0110 drcWidget.cpp:375         Failed to load: {} WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/drcWidget.cpp#L375
+GUI 0111 staGuiInterface.cpp:277   Timing pin {} has a null net. ERROR https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/staGuiInterface.cpp#L277
+GUI 0112 descriptor_registry.cpp:101 No descriptor is registered for type {}. WARN https://github.com/The-OpenROAD-Project/OpenROAD/tree/master/engine-output/public_build/source/src/gui/src/descriptor_registry.cpp#L101
